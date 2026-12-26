@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T13:20:50.681Z",
+ "updatedAt": "2026-12-26T21:58:17.098Z",
  "polls": {
   "from": "2023-08-12",
   "to": "2023-09-11",
@@ -145,14 +145,6 @@
      "date": "2026-12-13T23:04:00.000Z"
     },
     {
-     "title": "Programme de David Lisnard : \"Ce programme je le combats à 100 %\", déclare Nathalie Arthaud, candidate Lutte ouvrière à la présidentielle",
-     "url": "https://www.msn.com/fr-fr/actualite/other/programme-de-david-lisnard-ce-programme-je-le-combats-%C3%A0-100-d%C3%A9clare-nathalie-arthaud-candidate-lutte-ouvri%C3%A8re-%C3%A0-la-pr%C3%A9sidentielle/vi-AA2jqqar",
-     "source": "BFMTV",
-     "excerpt": "Nathalie Arthaud, candidate Lutte ouvrière à la présidentielle, était l'invitée de BFMTV ce samedi 12 décembre ...",
-     "image": "https://www.bing.com/th?id=ONUT.2ZMCxyHNqd_1PnjZ9VNipw&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-12T10:57:28.000Z"
-    },
-    {
      "title": "Présidentielle : Nathalie Arthaud défend la lutte des classes face à la « Nouvelle France » de Mélenchon",
      "url": "https://www.lavoixdelain.fr/presidentielle-nathalie-arthaud-melenchon/",
      "source": "La Voix de l'Ain",
@@ -161,15 +153,30 @@
      "date": "2026-12-12T03:11:00.000Z"
     },
     {
-     "title": "Ain Présidentielle : Nathalie Arthaud (Lutte ouvrière) ne veut « pas raconter d’histoires aux travailleurs »",
-     "url": "https://www.leprogres.fr/elections/2026/12/12/presidentielle-nathalie-arthaud-(lutte-ouvriere)-ne-veut-pas-raconter-d-histoires-aux-travailleurs",
-     "source": "Le Progrès",
-     "excerpt": "Devant 80 personnes, la candidate du « camp des travailleurs » à la Présidentielle de 2027 a défendu son « alternative au capitalisme », ce ...",
+     "title": "Chambéry En meeting, Nathalie Arthaud a mis en avant la force que représentent les travailleurs",
+     "url": "https://www.ledauphine.com/elections/2026/12/09/en-meeting-nathalie-arthaud-a-mis-en-avant-la-force-que-representent-les-travailleurs",
+     "source": "Le Dauphiné Libéré",
+     "excerpt": "Nathalie Arthaud, porte-parole de Lutte ouvrière (LO) depuis 2008 et candidate du parti à l’élection présidentielle de 2027, était au Chambéry ...",
      "image": null,
-     "date": "2026-12-11T22:00:00.000Z"
+     "date": "2026-12-09T08:42:00.000Z"
+    },
+    {
+     "title": "Présidentielle 2027 : de passage à Grenoble, la candidate Lutte ouvrière Nathalie Arthaud appelle à « renverser la société capitaliste »",
+     "url": "https://www.placegrenet.fr/2026/12/09/presidentielle-2027-de-passage-a-grenoble-la-candidate-lutte-ouvriere-nathalie-arthaud-appelle-a-renverser-la-societe-capitaliste/696072",
+     "source": "Place Gre'net",
+     "excerpt": "Nathalie Arthaud, candidate Lutte Ouvrière à la présidentielle, de passage à Grenoble, appelle à « renverser la société capitaliste ».",
+     "image": null,
+     "date": "2026-12-09T06:58:00.000Z"
     }
    ],
    "videos": [
+    {
+     "id": "Yu5ZBKYfeJw",
+     "title": "L'éducation est au service du grand patronat #nathaliearthaud #lecampdestravailleurs #cac40",
+     "channel": "Nathalie Arthaud",
+     "date": "2026-12-26T14:00:04.000Z",
+     "own": true
+    },
     {
      "id": "AVXtgytIkwc",
      "title": "Lisnard, l'homme du MEDEF #nathaliearthaud #greve #lecampdestravailleurs",
@@ -217,13 +224,6 @@
      "title": "\"Liberté, Égalité, Fraternité\" ? #nathaliearthaud #lecampdestravailleurs #greve",
      "channel": "Nathalie Arthaud",
      "date": "2026-12-20T14:00:03.000Z",
-     "own": true
-    },
-    {
-     "id": "zuPfP73XGmQ",
-     "title": "Le front unique ouvrier #nathaliearthaud #lecampdestravailleurs #cac40 #greve",
-     "channel": "Nathalie Arthaud",
-     "date": "2026-12-19T18:00:14.000Z",
      "own": true
     }
    ],
@@ -423,8 +423,16 @@
      "url": "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/",
      "source": "Linternaute.com",
      "excerpt": "Qui sont les candidats à la présidentielle 2027 et surtout combien seront-ils en avril prochain ? La liste à jour en décembre.",
-     "image": "https://www.bing.com/th?id=ONUT.1zpIaEHvXw4cqsYdJDTUIQ&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-25T15:29:00.000Z"
+     "image": null,
+     "date": "2026-12-26T12:12:00.000Z"
+    },
+    {
+     "title": "François Asselineau, tête de liste de l’UPR aux élections européennes de juin 2024",
+     "url": "https://www.ouest-france.fr/politique/francois-asselineau/",
+     "source": "Ouest-France",
+     "excerpt": "François Asselineau : suivez toute l’actualité en direct tête de liste de l’UPR pour les européennes du 9 juin 2024, pour être informé de tous les événements et analyses sur le sujet en France et aill ...",
+     "image": null,
+     "date": "2026-12-25T16:01:00.000Z"
     },
     {
      "title": "En images : Que proposent les candidats à l’élection présidentielle pour les Outre-mer ?",
@@ -467,36 +475,12 @@
      "date": "2026-12-18T08:00:00.000Z"
     },
     {
-     "title": "Le champagne Asselineau, le t-shirt \"Moins de connards plus de Lisnard\"… les goodies politiques de plus ou moins bon goût",
-     "url": "https://www.laprovence.com/article/politique/2809640812041414/le-champagne-asselineau-le-t-shirt-moins-de-connards-plus-de-lisnard-les-goodies-politiques-de-plus-ou-moins-bon-gout",
-     "source": "La Provence",
-     "excerpt": "Le champagne Asselineau, le t-shirt \"Moins de connards plus de Lisnard\"… les goodies politiques de plus ou moins bon goût ...",
-     "image": "https://www.bing.com/th?id=ONUT.cSK7oCX2vaJAc45yzamnKg&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-18T02:59:00.000Z"
-    },
-    {
-     "title": "François Asselineau, tête de liste de l’UPR aux élections européennes de juin 2024",
-     "url": "https://www.ouest-france.fr/politique/francois-asselineau/",
-     "source": "Ouest-France",
-     "excerpt": "François Asselineau : suivez toute l’actualité en direct tête de liste de l’UPR pour les européennes du 9 juin 2024, pour être informé de tous les événements et analyses sur le sujet en France et aill ...",
-     "image": null,
-     "date": "2026-12-17T16:00:00.000Z"
-    },
-    {
-     "title": "“Il a fait un peu honte” : sur son île natale de la Guadeloupe, Teddy Riner en prend pour son grade après son début de campagne décevant pour la présidentielle 2027",
-     "url": "https://www.gala.fr/politique/il-a-fait-un-peu-honte-sur-son-ile-natale-de-la-guadeloupe-teddy-riner-en-prend-pour-son-grade-apres-son-debut-de-campagne-decevant-pour-la-presidentielle-2027-20261216",
+     "title": "“Il m’est arrivé de rêver de lui” : Véronique Sanson fan d’un candidat à la présidentielle 2027 loin d’être favori, il répond à sa belle déclaration d’amour",
+     "url": "https://www.gala.fr/politique/il-m-est-arrive-de-rever-de-lui-veronique-sanson-fan-d-un-candidat-a-la-presidentielle-2027-loin-d-etre-favori-il-repond-a-sa-belle-declaration-d-amour-20261214",
      "source": "Gala",
-     "excerpt": "Après un début de campagne marqué par plusieurs polémiques, Teddy Riner est sévèrement jugé par certains observateurs. Même sur ses terres natales, en Guadeloupe, les critiques fusent.",
-     "image": "https://www.bing.com/th?id=ONUT.sfSpw24NL57XU3Ytz29-1g&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-16T13:09:00.000Z"
-    },
-    {
-     "title": "Raphaël Glucksmann charismatique ? - Le Meilleur pour la fin d’Andrea Bruche",
-     "url": "https://tv-programme.com/c-a-vous-la-suite-emission/replay/raphael-glucksmann-charismatique-le-meilleur-pour-la-fin-d-andrea-bruche-R6b1db002a2f7e",
-     "source": "Programme TV",
-     "excerpt": "Le meeting de Raphaël Glucksmann le fait (beaucoup) transpirer Le brin de voix de Fabien Roussel François Asselineau fait salle comble (ou pas)... Jean-Philippe Tanguy, Monsieur \"bonjouuu\" Le tour de ...",
-     "image": "https://www.bing.com/th?id=ONUT.tFh93nkDKUrWok1k1K298A&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-12T12:13:00.000Z"
+     "excerpt": "Comment rester indifférent face à une si belle déclaration ? Ce vendredi 11 décembre, un candidat à la présidentielle a réagi au soutien enthousiaste de Véronique Sanson, qui lui avait adressé de douc ...",
+     "image": "https://www.bing.com/th?id=ONUT.XNicMMwzOFeWvFhIHzZwiQ&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-14T14:17:00.000Z"
     },
     {
      "title": "Le Meilleur pour la fin - Raphaël Glucksmann charismatique ?",
@@ -511,8 +495,24 @@
      "url": "https://www.politiquematin.fr/francois-asselineau-rcf-referendum-tradition-chretienne-12-decembre-2026",
      "source": "politiquematin.fr",
      "excerpt": "Sur RCF le 12 décembre 2026, François Asselineau propose d’inscrire la tradition chrétienne dans la Constitution par référendum. Ce que dit le texte en vigueur.",
-     "image": "https://www.bing.com/th?id=ONUT.o_SBsp1W3-rPIjR1FoaX6Q&pid=News&w=800&h=450&c=14",
+     "image": null,
      "date": "2026-12-12T08:45:00.000Z"
+    },
+    {
+     "title": "Les révélations de Mediapart sur Mélenchon replongent LFI dans les soupçons d’antisémitisme juste avant 2027",
+     "url": "https://fr.news.yahoo.com/sport/r%C3%A9v%C3%A9lations-mediapart-m%C3%A9lenchon-replongent-lfi-131306983.html",
+     "source": "Yahoo Actualités",
+     "excerpt": "En exhumant des messages antisémites partagés par les comptes Facebook du candidat, le média d’investigation met les insoumis dans une situation délicate.",
+     "image": null,
+     "date": "2026-12-10T01:34:00.000Z"
+    },
+    {
+     "title": "François Asselineau (UPR) donne son avis sur la place des religions dans l'espace public",
+     "url": "https://www.msn.com/fr-be/actualite/other/fran%C3%A7ois-asselineau-upr-donne-son-avis-sur-la-place-des-religions-dans-lespace-public/vi-AA2iS2i3",
+     "source": "YouTube",
+     "excerpt": "Laïcité, islam et identité française : il explique pourquoi il souhaite encadrer la place des religions dans l'espace public ...",
+     "image": null,
+     "date": "2026-12-04T09:00:00.000Z"
     }
    ],
    "videos": [],
@@ -675,6 +675,14 @@
    },
    "news": [
     {
+     "title": "« 270 euros de plus chaque mois dès l'été 2027 » : Gabriel Attal relance en vidéo sa promesse… qui aurait un plafond",
+     "url": "https://www.msn.com/fr-fr/actualite/other/270-euros-de-plus-chaque-mois-d%C3%A8s-l%C3%A9t%C3%A9-2027-gabriel-attal-relance-en-vid%C3%A9o-sa-promesse-qui-aurait-un-plafond/ar-AA2kn3pr",
+     "source": "Capital",
+     "excerpt": "Gabriel Attal promet de supprimer la contribution sociale généralisée (CSG) prélevée sur les salaires s'il accède à l'Elysée en 2027. Le candidat Renaissance compte financer cette mesure à 40 milliard ...",
+     "image": "https://www.bing.com/th?id=ONUT.y7ttj6Zte3LIbRy11WDSAA&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T06:01:47.000Z"
+    },
+    {
      "title": "Gabriel Attal et Stéphane Séjourné installés près de Montmartre à Paris avant les retrouvailles, leur éphémère rupture ne s’était pas faite sans",
      "url": "https://www.msn.com/fr-fr/actualite/other/gabriel-attal-et-st%C3%A9phane-s%C3%A9journ%C3%A9-install%C3%A9s-pr%C3%A8s-de-montmartre-%C3%A0-paris-avant-les-retrouvailles-leur-%C3%A9ph%C3%A9m%C3%A8re-rupture-ne-s-%C3%A9tait-pas-faite-sans/ar-AA2kmxA3",
      "source": "Gala",
@@ -753,14 +761,6 @@
      "excerpt": "Gabriel Attal, candidat du parti Renaissance, ambitionne de succéder à Emmanuel Macron à l’Élysée. Ancien Premier ministre, ancien ministre de l’Éducation nationale et secrétaire général de Renaissanc ...",
      "image": "https://www.bing.com/th?id=ONUT.pJ8NTikasE55qdxGCQgAEQ&pid=News&w=800&h=450&c=14",
      "date": "2026-12-22T07:42:00.000Z"
-    },
-    {
-     "title": "Présidentielle 2027 : Gabriel Attal, Édouard Philippe, Jean-Luc Mélenchon... La stratégie des candidats pour s'inviter au réveillon de Noël",
-     "url": "https://www.ladepeche.fr/2026/12/20/presidentielle-2027-gabriel-attal-edouard-philippe-jean-luc-melenchon-la-strategie-des-candidats-pour-sinviter-au-reveillon-de-noel-13710016.php",
-     "source": "La Dépêche",
-     "excerpt": "Gabriel Attal lance une vaste campagne de communication pour Noël, avec 500 000 courriers et 3 millions de \"pledge cards\" envoyés aux professionnels. D'autres candidats, comme Jean-Luc Mélenchon et Ra ...",
-     "image": "https://www.bing.com/th?id=ONUT.esGyQdf0uDF-WCd9XzOg1g&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-19T22:15:00.000Z"
     }
    ],
    "videos": [
@@ -824,6 +824,24 @@
    "posts": [],
    "podcasts": [
     {
+     "title": "Dans l'ombre des candidats : Gabriel Attal",
+     "show": "Le journal de campagne",
+     "url": "https://podcasts.apple.com/fr/podcast/dans-lombre-des-candidats-gabriel-attal/id6803980345?i=1000809198370&uo=4",
+     "audio": "https://audio.audiomeans.fr/file/PcNCvtcnHj/17e1aebe-9a5f-467f-9159-df295c9d11d6.mp3?_=1798093981",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/12/76/3a/12763a0a-c2d9-7d2c-7577-ec5f1dc5b200/mza_14902481108259420018.jpg/600x600bb.jpg",
+     "date": "2026-12-24T06:29:31.000Z",
+     "duration": 3
+    },
+    {
+     "title": "Dans l'ombre des candidats : Gabriel Attal",
+     "show": "RTL 100% Présidentielle",
+     "url": "https://podcasts.apple.com/fr/podcast/dans-lombre-des-candidats-gabriel-attal/id6831536038?i=1000809198737&uo=4",
+     "audio": "https://audio.audiomeans.fr/file/PcNCvtcnHj/5ac813ad-e8f0-4414-a00c-538131228f13.mp3?_=1798094340",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/80/42/4f/80424f03-4c2c-732b-aea5-abb2dd3768b6/mza_16720262967501179350.jpg/600x600bb.jpg",
+     "date": "2026-12-24T06:29:31.000Z",
+     "duration": 3
+    },
+    {
      "title": "BEST OF - Gabriel Attal, l'enfant qui a vite grandi",
      "show": "Pastureau défait l'info",
      "url": "https://podcasts.apple.com/fr/podcast/best-of-gabriel-attal-lenfant-qui-a-vite-grandi/id6804624781?i=1000809066060&uo=4",
@@ -831,15 +849,6 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/17/ee/a9/17eea9e3-b4ea-ad30-27a1-53b7a30f50ea/mza_8104766668964890676.jpg/600x600bb.jpg",
      "date": "2026-12-23T12:29:07.000Z",
      "duration": 3
-    },
-    {
-     "title": "DOS À DOS x Gabriel Attal",
-     "show": "DOS À DOS",
-     "url": "https://podcasts.apple.com/fr/podcast/dos-%C3%A0-dos-x-gabriel-attal/id6832651425?i=1000808898771&uo=4",
-     "audio": "https://anchor.fm/s/119e78654/podcast/play/131981136/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F440200892-44100-2-d20d3f7bd77d48.mp3",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/PodcastSource211/v4/f2/ad/6d/f2ad6d3f-e1d2-26e1-b8bd-7c2cb643c124/813e7707-597e-4499-a776-05f7928537ae.jpg/600x600bb.jpg",
-     "date": "2026-12-22T17:00:00.000Z",
-     "duration": 18
     },
     {
      "title": "\"Tout destin est cousu d'enfance \" - Gabriel Attal [2/11]",
@@ -903,15 +912,6 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/21/78/1a/21781abc-45bb-06fd-1d2e-4de011bd1d6d/mza_13674124776806969531.png/600x600bb.jpg",
      "date": "2026-12-01T00:00:00.000Z",
      "duration": null
-    },
-    {
-     "title": "Ma soirée avec Gabriel Attal",
-     "show": "Eugénie Bastié - Les signatures d'Europe 1",
-     "url": "https://podcasts.apple.com/fr/podcast/ma-soir%C3%A9e-avec-gabriel-attal/id1649292363?i=1000803080941&uo=4",
-     "audio": "https://audio.audiomeans.fr/file/PcNCvtcnHj/bcf8e090-8647-49e4-a5e8-8a67ba8ed6a2.mp3?_=1795162535",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/28/87/fc/2887fcf3-d7f7-fc2b-7b7c-265c845e5c04/mza_18308900663967654809.jpg/600x600bb.jpg",
-     "date": "2026-11-20T07:52:48.000Z",
-     "duration": 3
     }
    ]
   },
@@ -960,12 +960,12 @@
    },
    "news": [
     {
-     "title": "« Il n'est pas rentré dans Gaza » : les mensonges de Jean-Noël Barrot démontés par des ONG, des historiens et la propagande d'Israël",
-     "url": "https://www.msn.com/fr-fr/actualite/other/il-n-est-pas-rentr%C3%A9-dans-gaza-les-mensonges-de-jean-no%C3%ABl-barrot-d%C3%A9mont%C3%A9s-par-des-ong-des-historiens-et-la-propagande-d-isra%C3%ABl/ar-AA2kgygr",
+     "title": "« Il n'est pas rentré dans Gaza » : les mensonges de Jean-Noël Barrot démontés par des ONG, des historiens… et la propagande d'Israël",
+     "url": "https://www.humanite.fr/monde/armee-israelienne/il-nest-pas-rentre-dans-gaza-les-mensonges-de-jean-noel-barrot-demontes-par-des-ong-des-historiens-et-la-propagande-disrael",
      "source": "L'Humanité",
-     "excerpt": "Depuis son opération de communication au poste-frontière de Kerem Shalom, au bord de la bande de Gaza, Jean-Noël Barrot se retrouve au centre des critiques. De l'ONG Médecins du Monde au ministère des ...",
-     "image": "https://www.bing.com/th?id=ONUT.VNg2D_zNzQrZmRdZYPaMhg&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-24T04:12:38.000Z"
+     "excerpt": "Depuis son opération de communication au poste-frontière de Kerem Shalom, au bord de la bande de Gaza, Jean-Noël Barrot se retrouve au centre des critiques. De l'ONG Médecins du Monde ...",
+     "image": "https://www.bing.com/th?id=ONUT.j-a3f9Yghvc41c_9zz0Ejg&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-24T03:12:00.000Z"
     },
     {
      "title": ": Vrai ou faux Le ministre des Affaires étrangères français, Jean-Noël Barrot, est-il vraiment entré dans Gaza ?",
@@ -974,14 +974,6 @@
      "excerpt": "Le chef de la diplomatie française a annoncé lundi être entré dans ce territoire dévasté par les bombardements israéliens, \"une première\" depuis 2023. Si Jean-Noël Barrot a bien foulé le sol gazaoui d ...",
      "image": "https://www.bing.com/th?id=ONUT.3ZG0YVtjaYulZrC4x2FE8A&pid=News&w=800&h=450&c=14",
      "date": "2026-12-23T10:15:00.000Z"
-    },
-    {
-     "title": "Vraie-fausse entrée dans la bande de Gaza : Jean-Noël Barrot maintient sa version et se dit victime d’un «torrent de haine»",
-     "url": "https://www.liberation.fr/international/moyen-orient/vraie-fausse-entree-dans-la-bande-de-gaza-jean-noel-barrot-maintient-sa-version-et-se-dit-victime-dun-torrent-de-haine-20261223_FTSXTPH23VC7VLI6LOD6L4BZUA/",
-     "source": "Libération",
-     "excerpt": "Alors que la presse israélienne conteste qu’il est entré dans le territoire palestinien, le ministre des Affaires étrangères a dénoncé une polémique alimentée par «l’extrême droite raciste israélienne ...",
-     "image": null,
-     "date": "2026-12-23T05:25:00.000Z"
     },
     {
      "title": "Jean-Noël Barrot : après son entrée contestée à Gaza, pourquoi le ministre accuse un historien d'être \"complice de l'extrême droite israélienne\"",
@@ -998,30 +990,6 @@
      "excerpt": "Lors de sa visite ce lundi au point de passage de Kerem Shalom, entre Gaza, Israël et l'Égypte, le ministre français des Affaires étrangères, Jean-Noël Barrot, a facilité l'évacuation de 43 Palestinie ...",
      "image": "https://www.bing.com/th?id=ONUT.1oDg41WXE3JUwfcSNgQOSQ&pid=News&w=800&h=450&c=14",
      "date": "2026-12-23T04:53:00.000Z"
-    },
-    {
-     "title": "\"Je n'ai pas parlé de levée de sanctions\" : Jean-Noël Barrot met en garde le gouvernement Eisenkot",
-     "url": "https://www.i24news.tv/fr/actu/france/artc-je-n-ai-pas-parle-de-levee-de-sanctions-jean-noel-barrot-met-en-garde-le-gouvernement-eisenkot",
-     "source": "i24NEWS",
-     "excerpt": "Barrot réclame l'application du plan de paix pour Gaza, le libre accès de l'aide humanitaire, l'arrêt de l'expansion des implantations et des violences en Judée-Samarie, ainsi qu'un dialogue régional ...",
-     "image": "https://www.bing.com/th?id=ONUT.8pUAwp-IMq3YsuBy5wULVw&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-23T02:12:00.000Z"
-    },
-    {
-     "title": "Après l'explosion d'une usine en Serbie, Jean-Noël Barrot \"souhaite que l'enquête internationale puisse faire toute la lumière sur cette attaque\"",
-     "url": "https://www.franceinfo.fr/monde/europe/explosion-meurtriere-dans-une-usine-en-serbie/apres-l-explosion-d-une-usine-en-serbie-jean-noel-barrot-souhaite-que-l-enquete-internationale-puisse-faire-toute-la-lumiere-sur-cette-attaque_8341160.html",
-     "source": "France Info",
-     "excerpt": "Alors que les renseignements américains estiment que la Russie est derrière l'explosion d'une usine d'armement en Serbie, ayant fait 20 morts et 1 800 blessés, le ministre des Affaires étrangères décl ...",
-     "image": "https://www.bing.com/th?id=ONUT.bO8ZE-yWHy6A61jKzCCkDg&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-23T01:44:00.000Z"
-    },
-    {
-     "title": "Proche-Orient Gaza : Jean-Noël Barrot affirme avoir « facilité » l’évacuation de 43 Palestiniens, dont 16 mineurs",
-     "url": "https://www.ledauphine.com/defense-guerre-conflit/2026/12/23/gaza-jean-noel-barrot-affirme-avoir-facilite-l-evacuation-de-43-palestiniens-dont-16-mineurs",
-     "source": "Le Dauphiné Libéré",
-     "excerpt": "Le ministre des Affaires étrangères a indiqué ce mercredi avoir facilité l'évacuation de 43 Palestiniens lors de sa visite au poste-frontière de Kerem Shalom.",
-     "image": "https://www.bing.com/th?id=ONUT.-nAM0lMfkxgm_W8as3QXqg&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-23T01:35:00.000Z"
     },
     {
      "title": "Jean-Noël Barrot à Gaza : le ministre affirme avoir « facilité » l’évacuation de 43 Palestiniens et dénonce les « profiteurs de guerre »",
@@ -1054,6 +1022,38 @@
      "excerpt": "Que restera-t-il de cette visite éclair du ministre français des Affaires étrangères sur le territoire palestinien lundi ? Un fiasco diplomatique, déplore Vincent Lemire, historien spécialiste du Moye ...",
      "image": "https://www.bing.com/th?id=ONUT.f55NM6nydPsHy-sdd-vEDw&pid=News&w=800&h=450&c=14",
      "date": "2026-12-22T08:00:00.000Z"
+    },
+    {
+     "title": "France-Chine : Jean-Noël Barrot plaide pour le commerce et l'IA à Pékin",
+     "url": "https://lepetitjournal.com/shanghai/france-chine-jean-noel-barrot-plaide-pour-le-commerce-et-lia-pekin-462940",
+     "source": "lepetitjournal.com",
+     "excerpt": "En visite à Pékin les 10 et 11 décembre, Jean-Noël Barrot a plaidé pour un commerce UE-Chine rééquilibré et souligné une convergence franco-chinoise sur la maîtrise de l'intelligence artificielle.",
+     "image": "https://www.bing.com/th?id=ONUT.-mZPEw6SkHuKSVG5Aji5JA&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-22T06:00:00.000Z"
+    },
+    {
+     "title": "«Je viens d’entrer à Gaza», «levée du blocus» : les exagérations de Jean-Noël Barrot lors de sa visite au poste-frontière de Kerem Shalom",
+     "url": "https://www.lefigaro.fr/international/je-viens-d-entrer-a-gaza-levee-du-blocus-les-exagerations-de-jean-noel-barrot-lors-de-sa-visite-au-poste-frontiere-de-kerem-shalom-20261222",
+     "source": "Le Figaro",
+     "excerpt": "LA VÉRIF’ - Dans une singulière mise en scène relayée sur ses réseaux sociaux lundi 21 décembre, le ministre français des Affaires étrangères se félicite d’avoir «fait passer un convoi humanitaire de ...",
+     "image": "https://www.bing.com/th?id=ONUT.1n2AF039eUuJu65ATy9Z8w&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-22T02:36:00.000Z"
+    },
+    {
+     "title": "Jean-Noël Barrot à Gaza : « Il était sur un territoire gazaoui », affirme l’ambassadeur d’Israël en France, réfutant l’existence d’un « blocus »",
+     "url": "https://www.leparisien.fr/international/jean-noel-barrot-a-gaza-il-etait-sur-un-territoire-gazaoui-affirme-lambassadeur-disrael-en-france-refutant-lexistence-dun-blocus-22-12-2026-YKWQNMMMEZG5BLH6LWDMKZEULY.php",
+     "source": "Le Parisien",
+     "excerpt": "L’ambassadeur d’Israël en France est revenu ce mardi sur l’incursion de Jean-Noël Barrot à Gaza. Joshua Zarka a d’ailleurs assuré qu’il n’y ...",
+     "image": "https://www.bing.com/th?id=ONUT.iqe1zAilkUdR1Stx5Ipw8A&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-22T00:56:00.000Z"
+    },
+    {
+     "title": "Jean-Noël Barrot a-t-il vraiment été à Gaza ? Voici ce que l’on sait de sa vraie (fausse) incursion du ministre",
+     "url": "https://fr.news.yahoo.com/sport/jean-no%C3%ABl-barrot-t-vraiment-150100821.html",
+     "source": "Yahoo Actualités",
+     "excerpt": "Le patron du Quai d’Orsay a annoncé lundi être entré brièvement « à Gaza », avant d’être démenti par plusieurs sources israéliennes et humanitaires.",
+     "image": "https://www.bing.com/th?id=ONUT.QcXl1xd5PilBruL36HinMQ&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-21T23:01:00.000Z"
     }
    ],
    "videos": [],
@@ -1338,7 +1338,7 @@
      "text": "J’étais l’invitée ce matin de Benjamin Glaise sur Sud Radio. L’occasion de mettre en avant ma première priorité : la santé !\n\nm.youtube.com/watch?v=eOaw...",
      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:6ibwetb65q2ptygwrnpxruem/bafkreifomwiop44dkxgqivr6rxta3odgcmsqoiksywwwdqkdtdsuxb4qey",
      "date": "2026-12-24T12:20:39.189Z",
-     "likes": 14,
+     "likes": 15,
      "reposts": 6,
      "url": "https://bsky.app/profile/delphinebatho.bsky.social/post/3n5g2y64si22n"
     },
@@ -1544,11 +1544,11 @@
     },
     {
      "title": "Sur franceinfo, Olivier Becht revendique 200 à 250 promesses de parrainage et propose un candidat unique du centre",
-     "url": "https://www.msn.com/fr-xl/actualite/other/sur-franceinfo-olivier-becht-revendique-200-%C3%A0-250-promesses-de-parrainage-et-propose-un-candidat-unique-du-centre/ar-AA2k8UD6",
-     "source": "Politique Matin",
-     "excerpt": "Candidat à l’élection présidentielle de 2027, Olivier Becht a revendiqué sur franceinfo entre 200 et 250 promesses de parrainage et appelé au rassemblement du centre. Le socialiste François Kalfon a c ...",
-     "image": "https://www.bing.com/th?id=ONUT.sD6c51MXcoIjVvNlNHOmVw&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-22T11:18:42.000Z"
+     "url": "https://www.politiquematin.fr/olivier-becht-franceinfo-200-250-parrainages-candidat-centre-22-decembre-2026",
+     "source": "politiquematin.fr",
+     "excerpt": "Olivier Becht revendique 200 à 250 promesses de parrainage et souhaite une candidature unique du centre sur franceinfo le 22 décembre 2026.",
+     "image": "https://www.bing.com/th?id=ONUT.kvkS_f6LcQobBt9uKrEOSQ&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-22T11:19:00.000Z"
     },
     {
      "title": "«J’ai rarement visité une entreprise avec un tel état d’esprit» : un candidat à la présidentielle dans une chaudronnerie en Loire-Atlantique",
@@ -1754,28 +1754,28 @@
    },
    "news": [
     {
-     "title": "Calvados : Agression raciste contre trois enfants à Lisieux, l’affaire prend une dimension nationale",
-     "url": "https://fr.news.yahoo.com/sport/calvados-agression-raciste-contre-trois-172236182.html",
-     "source": "Yahoo Actualités",
-     "excerpt": "Xénophobie - À Lisieux (Calvados), trois enfants auraient été visés par une agression raciste le 15 décembre. L’automobiliste soupçonné, en détention provisoire, sera jugé le 15 février. L’affaire a p ...",
-     "image": "https://www.bing.com/th?id=ONUT.hy4iYFv2wmFkerSMhlcXHg&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-24T01:22:00.000Z"
-    },
-    {
-     "title": "Agression raciste à Lisieux : un homme écroué après avoir menacé de mort et tenté de renverser trois enfants et leur oncle en voiture",
-     "url": "https://www.leparisien.fr/faits-divers/agression-raciste-a-lisieux-un-homme-ecroue-apres-avoir-menace-de-mort-et-tente-de-renverser-trois-enfants-et-leur-oncle-en-voiture-23-12-2026-5UFXH4XMTZBYBFWFKPNWP7BIC4.php",
-     "source": "Le Parisien",
-     "excerpt": "À Lisieux, Yoann B., 33 ans, a été placé en détention provisoire après avoir proféré des injures racistes et tenté de renverser trois enfant ...",
-     "image": "https://www.bing.com/th?id=ONUT.Aq0jrsLDrsiDq1bNONWkcw&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-23T12:59:00.000Z"
+     "title": "Attaque raciste à Lisieux : le silence assourdissant du gouvernement",
+     "url": "https://www.humanite.fr/societe/antiracisme/attaque-raciste-a-lisieux-le-silence-assourdissant-du-gouvernement",
+     "source": "L'Humanité",
+     "excerpt": "Trois enfants noirs pris pour cible à la sortie de l’école à Lisieux, un suspect aux sympathies d’extrême droite et, pour toute réaction publique du gouvernement, un tweet ...",
+     "image": "https://www.bing.com/th?id=ONUT.UcnDIesw2kOQix7DlAheDw&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T04:00:00.000Z"
     },
     {
      "title": "Aurore Bergé, ministre déléguée chargée des Relations avec le Parlement",
      "url": "https://www.ouest-france.fr/politique/aurore-berge/",
      "source": "Ouest-France",
      "excerpt": "Aurore Bergé : suivez toute l’actualité en direct d’Aurore Bergé, ministre déléguée chargée des Relations avec le Parlement, soyez informé de toute l’info en continu, en images et en vidéos.",
-     "image": "https://www.bing.com/th?id=ONUT.Dtm0xB5DVUE_HIVIQmFuuA&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-22T16:01:00.000Z"
+     "image": "https://www.bing.com/th?id=ONUT.FG2jUDV3cJtJN2N0JefKNA&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-25T16:01:00.000Z"
+    },
+    {
+     "title": "Calvados : Agression raciste contre trois enfants à Lisieux, l’affaire prend une dimension nationale",
+     "url": "https://fr.news.yahoo.com/sport/calvados-agression-raciste-contre-trois-172236182.html",
+     "source": "Yahoo Actualités",
+     "excerpt": "Xénophobie - À Lisieux (Calvados), trois enfants auraient été visés par une agression raciste le 15 décembre. L’automobiliste soupçonné, en détention provisoire, sera jugé le 15 février. L’affaire a p ...",
+     "image": "https://www.bing.com/th?id=ONUT.hy4iYFv2wmFkerSMhlcXHg&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-24T01:22:00.000Z"
     },
     {
      "title": "Résultats élections législatives 10ème circonscription Yvelines",
@@ -1834,20 +1834,20 @@
      "date": "2026-12-17T01:01:00.000Z"
     },
     {
+     "title": "Hommage national à Ginette Kolinka: Aurore Bergé \"regrette\" que la venue du RN a conduit son petit fils à annuler sa venue",
+     "url": "https://www.bfmtv.com/societe/hommage-national-a-ginette-kolinka-aurore-berge-regrette-que-la-venue-du-rn-a-conduit-son-petit-fils-a-annuler-sa-venue_AN-202612170329.html",
+     "source": "BFMTV",
+     "excerpt": "L'un des petits-fils de Ginette Kolinka a annoncé ce jeudi 17 décembre qu'il ne se rendrait pas à l'hommage national de sa grand-mère dans la matinée en raison de la présence du RN, qui sera présent c ...",
+     "image": "https://www.bing.com/th?id=ONUT.EIBe3ERJyTlKCltAtAAhAg&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-17T01:01:00.000Z"
+    },
+    {
      "title": "Audiences chaînes info : Volodymyr Zelensky et François Hollande suivis sur BFMTV, catastrophe pour Aurore Bergé et Edouard Philippe sur LCI",
      "url": "https://www.cg-tv.com/articles/audiences-chaines-info-volodymyr-zelensky-et-francois-hollande-suivis-sur-bfmtv-catastrophe-pour-aurore-berge-et-edouard-philippe-sur-lci",
      "source": "cg-tv.com",
      "excerpt": "Chaque jour, CGTV dresse le bilan des audiences télévisées à partir des communiqués de presse adressés aux rédactions par les diffuseurs et les producteurs, des chiffres rendus publics par les chaînes ...",
      "image": "https://www.bing.com/th?id=ONUT.TVzmaxhGX21Ob8jgoZgsJw&pid=News&w=800&h=450&c=14",
      "date": "2026-12-16T19:33:00.000Z"
-    },
-    {
-     "title": "Hommage national à Ginette Kolinka: Aurore Bergé \"regrette\" que la venue du RN a conduit son petit fils à annuler sa venue",
-     "url": "https://fr.news.yahoo.com/hommage-national-%C3%A0-ginette-kolinka-090111937.html",
-     "source": "Yahoo Actualités",
-     "excerpt": "L'un des petits-fils de Ginette Kolinka a annoncé ce jeudi 17 décembre qu'il ne se rendrait pas à l'hommage national de sa grand-mère dans la matinée en raison de la présence du RN, qui sera présent c ...",
-     "image": null,
-     "date": "2026-12-16T17:01:00.000Z"
     }
    ],
    "videos": [
@@ -2044,7 +2044,7 @@
      "source": "Valeurs actuelles",
      "excerpt": "Xavier Bertrand est un homme politique français qui a occupé de nombreux postes au sein du gouvernement. Il a été le maire de Saint-Quentin pendant cinq ans. En plus de ses fonctions de maire, Xavier ...",
      "image": "https://www.bing.com/th?id=ONUT.nCfsepK9uar3VZ4IvxWk4A&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-24T16:00:00.000Z"
+     "date": "2026-12-25T16:01:00.000Z"
     },
     {
      "title": "Bayrou, Guaino, Bertrand : ces droites réfractaires à la Lisnard-mania",
@@ -2103,14 +2103,6 @@
      "date": "2026-12-20T04:06:00.000Z"
     },
     {
-     "title": "L’ABC du jeudi 17 décembre 2026",
-     "url": "https://tv-programme.com/c-a-vous-la-suite-emission/replay/l-abc-du-jeudi-17-decembre-2026-R6b24478397417",
-     "source": "Programme TV",
-     "excerpt": "Au programme :- Qu’ont fait Héléna, Ludovic et Martine cette semaine ?- Merci Gérard Larcher qui a fait la blague de l’année !- Le jeu olfactif (dégoûtant) d’Édouard Philippe…- Xavier Bertrand prend s ...",
-     "image": "https://www.bing.com/th?id=ONUT.YEogZyNbGtPqu_HRpp87DA&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-17T12:13:00.000Z"
-    },
-    {
      "title": "OMG, le cadeau de l’année est arrivé - L’ABC de Bertrand Chameroy - 17/12/26",
      "url": "https://tv-programme.com/c-a-vous-emission/replay/omg-le-cadeau-de-l-annee-est-arrive-l-abc-de-bertrand-chameroy-17-12-26-R6b2448024be10",
      "source": "Programme TV",
@@ -2133,6 +2125,14 @@
      "excerpt": "Tour de France Femmes 2028 - Marion Rousse, Xavier Bertrand, Antoine Sillani... les Hauts-de-France ...",
      "image": "https://www.bing.com/th?id=ONUT.aHpGUertDOqaHZ2co6rK0A&pid=News&w=800&h=450&c=14",
      "date": "2026-12-17T03:35:01.000Z"
+    },
+    {
+     "title": "Tour de France Femmes 2028 - Marion Rousse, Xavier Bertrand et Antoine Sillani",
+     "url": "https://www.msn.com/fr-fr/sport/cyclisme/tour-de-france-femmes-2028-marion-rousse-xavier-bertrand-et-antoine-sillani/vi-AA2jLleG",
+     "source": "Dailymotion",
+     "excerpt": "Le Tour de France Femmes avec Zwift 2028 débutera par deux étapes tracées dans les Hauts-de-France avant d’explorer de nouveaux horizons en repartant de Maubeuge au troisième jour de course. D’Arras à ...",
+     "image": "https://www.bing.com/th?id=ONUT.MjnE-YyEuzK8ii9HIg7yfA&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-17T03:32:31.000Z"
     }
    ],
    "videos": [],
@@ -2323,12 +2323,20 @@
    },
    "news": [
     {
-     "title": "Yaël Braun-Pivet a reçu - et déclaré - de surprenants cadeaux en 2026 : ce chanteur d’un groupe français que vous connaissez tous lui a offert 5 p...",
-     "url": "https://www.msn.com/fr-fr/divertissement/c%C3%A9l%C3%A9brit%C3%A9s/ya%C3%ABl-braun-pivet-a-re%C3%A7u-et-d%C3%A9clar%C3%A9-de-surprenants-cadeaux-en-2026-ce-chanteur-d-un-groupe-fran%C3%A7ais-que-vous-connaissez-tous-lui-a-offert-5-p/ar-AA2km5WO",
+     "title": "Yaël Braun-Pivet déclare ses cadeaux reçus dans le cadre de ses fonctions : maillot du PSG, billets pour Indochine, une sélection qui en dit long sur sa personnalité",
+     "url": "https://www.closermag.fr/politique/yael-braun-pivet-declare-ses-cadeaux-recus-dans-le-cadre-de-ses-fonctions-maillot-du-psg-billets-pour-indochine-une-selection-qui-en-dit-long-sur-sa-personnalite-3676687",
+     "source": "Closer",
+     "excerpt": "La présidente de l'Assemblée nationale a reçu cinq places pour Indochine en 2026, offertes par Nicola Sirkis. D'autres cadeaux figurent dans ses déclarations officielles.",
+     "image": null,
+     "date": "2026-12-26T06:00:00.000Z"
+    },
+    {
+     "title": "Yaël Braun-Pivet a reçu - et déclaré - de surprenants cadeaux en 2026 : ce chanteur d’un groupe français que vous connaissez tous lui a offert 5 places de concert pour l ...",
+     "url": "https://www.gala.fr/politique/yael-braun-pivet-a-recu-et-declare-de-surprenants-cadeaux-en-2026-ce-chanteur-d-un-groupe-francais-que-vous-connaissez-tous-lui-a-offert-5-places-de-concert-pour-l-une-des-119-dates-de-sa-tournee-20261226",
      "source": "Gala",
      "excerpt": "Ayant un goût prononcé pour la musique, Yaël Braun-Pivet a reçu des cadeaux en 2026, dont des places de concerts pour aller voir un célèbre groupe français qui affichait 119 dates dans l’agenda de sa ...",
-     "image": "https://www.bing.com/th?id=ONUT.kto84f1lAsqbAXsZFuxnJw&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-26T00:36:12.000Z"
+     "image": "https://www.bing.com/th?id=ONUT.Lh1t1LTz99OXlgioyV8qdA&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T00:36:00.000Z"
     },
     {
      "title": "Cigares, chaussettes et places pour un concert d’Indochine : ces cadeaux insolites reçus en 2026 par les parlementaires",
@@ -2353,6 +2361,14 @@
      "excerpt": "\"Sur la destruction de la vie politique, 100%. Sur la reconstruction, 0%\". Après dix ans de macronisme, ce constat dressé par un député est largement partagé. De la promesse démocratique du ...",
      "image": "https://www.bing.com/th?id=ONUT.SjJwK8YgBs7Fc5zVOSQT3A&pid=News&w=800&h=450&c=14",
      "date": "2026-12-19T01:51:00.000Z"
+    },
+    {
+     "title": "Les ultimes motions de censures contre le gouvernement rejetées à l’Assemblée, le budget 2027 est désormais définitivement adopté",
+     "url": "https://rennes.maville.com/actu/actudet_-les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-l-assemblee-le-budget-2027-est-desormais-definitivement-adopte_54135-7619406_actu.Htm",
+     "source": "Rennes Maville",
+     "excerpt": "Les députés ont examiné ce vendredi 18 décembre les quatre ultimes motions de censure déposées par la gauche. Leur rejet a mis un terme à un ...",
+     "image": "https://www.bing.com/th?id=ONUT.Xd34SukXTw2YUZDo5_3k7A&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-18T14:36:00.000Z"
     },
     {
      "title": "Présidentielle 2027: Yaël Braun-Pivet veut \"un vrai candidat du centre\" et exclut toute idée d'alliance avec le Rassemblement national",
@@ -2393,22 +2409,6 @@
      "excerpt": "La présidente de l’Assemblée nationale Yaël Braun-Pivet plaide pour un « big bang démocratique » et l’instauration de la proportionnelle avant toute nouvelle dissolution ...",
      "image": "https://www.bing.com/th?id=ONUT.mnlfuTLthpgQyESrLhr1fw&pid=News&w=800&h=450&c=14",
      "date": "2026-12-17T23:21:00.000Z"
-    },
-    {
-     "title": "Hommage national à Ginette Kolinka : sur TF1, Yaël Braun-Pivet appelle le RN à \"respecter la volonté\" de la défunte",
-     "url": "https://www.tf1info.fr/politique/hommage-national-a-ginette-kolinka-sur-tf1-yael-braun-pivet-appelle-le-rn-a-respecter-la-volonte-de-la-defunte-2482883.html",
-     "source": "TF1 INFO",
-     "excerpt": "[VIDÉO] Alors que la famille de Ginette Kolinka s'oppose à la présence du Rassemblement national lors de l'hommage national prévu ce jeudi, Marine Le Pen réaffirme que son parti doit être représenté.",
-     "image": null,
-     "date": "2026-12-15T23:29:00.000Z"
-    },
-    {
-     "title": "Hommage à Ginette Kolinka : Yaël Braun-Pivet se dit «attristée que l’on parle plus de la polémique que d'elle»",
-     "url": "https://video.lefigaro.fr/figaro/politique/hommage-a-ginette-kolinka-yael-braun-pivet-se-dit-attristee-que-l-on-parle-plus-de-la-polemique-que-d-elle-20261216",
-     "source": "Figaro Live",
-     "excerpt": "Jeudi, un hommage national à Ginette Kolinka doit se tenir aux Invalides. La famille de la centenaire refuse la présence du Rassemblement national. Invitée de TF1 ce 16 décembre, la présidente de l’As ...",
-     "image": "https://www.bing.com/th?id=ONUT.xF5liZogC0a4xLO5YuPtMQ&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-15T23:19:00.000Z"
     }
    ],
    "videos": [],
@@ -2460,6 +2460,15 @@
      "duration": 3
     },
     {
+     "title": "Yaël Braun-Pivet, bientôt candidate à la présidentielle 2027 ?",
+     "show": "Y'en aura pour tout le monde - Cauet",
+     "url": "https://podcasts.apple.com/fr/podcast/ya%C3%ABl-braun-pivet-bient%C3%B4t-candidate-%C3%A0-la-pr%C3%A9sidentielle/id6803850234?i=1000806591706&uo=4",
+     "audio": "https://audio.audiomeans.fr/file/PcNCvtcnHj/87677a03-2cf7-4b4d-b104-29cabbc72480.mp3?_=1796832733&ps=0eb5aa0e-ca2f-4164-814a-4993e21b82d6",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/b8/93/06/b8930694-e80b-aa3e-a992-6e7389288c16/mza_8035308332135220143.jpg/600x600bb.jpg",
+     "date": "2026-12-09T14:26:34.000Z",
+     "duration": 3
+    },
+    {
      "title": "Yaël Braun-Pivet, présidente de l'Assemblée nationale, dit regretter qu'Emmanuel Macron n'ait jamais \"utilisé l'outil référendaire\"",
      "show": "Les invités de RTL",
      "url": "https://podcasts.apple.com/fr/podcast/ya%C3%ABl-braun-pivet-pr%C3%A9sidente-de-lassembl%C3%A9e-nationale/id81821026?i=1000806125430&uo=4",
@@ -2494,15 +2503,6 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/6e/c3/2b/6ec32b79-2560-40a5-3f5a-3fe7e677fa70/mza_7744718912297422250.jpg/600x600bb.jpg",
      "date": "2026-08-09T01:55:00.000Z",
      "duration": 10
-    },
-    {
-     "title": "Yaël Braun-Pivet : l'appétit vient en mangeant",
-     "show": "Elysée 2027 : ils feront l'élection",
-     "url": "https://podcasts.apple.com/fr/podcast/ya%C3%ABl-braun-pivet-lapp%C3%A9tit-vient-en-mangeant/id6788679475?i=1000776714107&uo=4",
-     "audio": "https://audio.audiomeans.fr/file/PcNCvtcnHj/eb721454-49c0-4020-bf3b-eb1811f7eb3b.mp3?_=1784006881",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/ac/65/d4/ac65d4eb-1e0d-4af5-764b-b5da00a86388/mza_1069742846635581755.jpg/600x600bb.jpg",
-     "date": "2026-07-14T05:24:56.000Z",
-     "duration": 3
     }
    ]
   },
@@ -2574,11 +2574,11 @@
     },
     {
      "title": "Sur LCI, Thierry Breton attend une clarification de la présidentielle fin janvier ou début février",
-     "url": "https://www.politiquematin.fr/thierry-breton-lci-presidentielle-2027-rassemblement-janvier-fevrier-20-decembre-2026",
-     "source": "politiquematin.fr",
-     "excerpt": "Sur LCI le 20 décembre 2026, Thierry Breton estime que l’offre présidentielle peut encore évoluer d’ici fin janvier ou début février.",
-     "image": "https://www.bing.com/th?id=ONUT.l2Vp5MyzDGuMHtxRBtSj5Q&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-20T12:13:00.000Z"
+     "url": "https://www.msn.com/fr-ch/actualite/other/sur-lci-thierry-breton-attend-une-clarification-de-la-pr%C3%A9sidentielle-fin-janvier-ou-d%C3%A9but-f%C3%A9vrier/ar-AA2jZtAx",
+     "source": "Politique Matin",
+     "excerpt": "Invité de LCI le 20 décembre 2026, Thierry Breton estime que l’espace politique entre Marine Le Pen et Jean-Luc Mélenchon peut encore se recomposer. L’ancien commissaire européen évoque la fin janvier ...",
+     "image": "https://www.bing.com/th?id=ONUT.pAjs1p_dsf5yMnvDijrccg&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-20T12:12:16.000Z"
     },
     {
      "title": "«Il aimait beaucoup dépenser» : Thierry Breton désigne le président qui a le plus creusé la dette",
@@ -2627,6 +2627,14 @@
      "excerpt": "Thierry Breton, ancien commissaire européen au marché intérieur, était l'invité de Laurence Ferrari dans Punchline, ce mercredi. Il est revenu sur les gouvernements ...",
      "image": null,
      "date": "2026-12-02T10:43:00.000Z"
+    },
+    {
+     "title": "Récession: «Cette situation me désole», affirme Thierry Breton",
+     "url": "https://video.lefigaro.fr/figaro/economie/cette-situation-me-desole-affirme-thierry-breton-apres-que-la-france-est-entree-en-recession-20261130",
+     "source": "Figaro Live",
+     "excerpt": "Ce lundi 30 novembre, l'ancien ministre de l'Économie Thierry Breton a déclaré au micro de Radio Classique que la France est aujourd'hui le « bonnet d'âne » européen économiquement. Le commissaire eur ...",
+     "image": null,
+     "date": "2026-11-29T23:56:00.000Z"
     }
    ],
    "videos": [],
@@ -2718,15 +2726,6 @@
      "duration": 2
     },
     {
-     "title": "Demanche pirate le Face à Face : Thierry Breton - 02/12",
-     "show": "Apolline Matin",
-     "url": "https://podcasts.apple.com/fr/podcast/demanche-pirate-le-face-%C3%A0-face-thierry-breton-02-12/id1528941766?i=1000805202658&uo=4",
-     "audio": "https://altice.simplecastaudio.com/d453a6c0-dffa-4fc3-86eb-0f4701eee0b5/episodes/9c96e920-e659-4c06-a839-3870589fcb5c/audio/128/default.mp3?aid=rss_feed&awCollectionId=d453a6c0-dffa-4fc3-86eb-0f4701eee0b5&awEpisodeId=9c96e920-e659-4c06-a839-3870589fcb5c&category=News&episode_published_at=2026-12-02T06%3A34%3A01&episode_title=Demanche+pirate+le+Face+%C3%A0+Face+%3A+Thierry+Breton+-+02%2F12&feed=b_MQr5Bi&network=&podcast_title=Apolline+Matin",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/17/71/1f/17711ffa-aa6c-c52c-788b-f5fef2c79ff6/mza_17092245807620191690.jpg/600x600bb.jpg",
-     "date": "2026-12-02T06:34:01.000Z",
-     "duration": 2
-    },
-    {
      "title": "Thierry Breton : « Il faut nous mettre ensemble pour lutter face aux empires qui nous entourent »",
      "show": "L’invité de la matinale",
      "url": "https://podcasts.apple.com/fr/podcast/thierry-breton-il-faut-nous-mettre-ensemble-pour/id1195872265?i=1000804816618&uo=4",
@@ -2770,6 +2769,15 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/39/76/ee/3976eecf-d670-7f75-ead1-54abe8d44266/mza_7164129159713795256.jpg/600x600bb.jpg",
      "date": "2026-10-20T19:24:11.000Z",
      "duration": 32
+    },
+    {
+     "title": "Face à Face : Thierry Breton - 11/09",
+     "show": "Face à Face",
+     "url": "https://podcasts.apple.com/fr/podcast/face-%C3%A0-face-thierry-breton-11-09/id82474163?i=1000789005064&uo=4",
+     "audio": "https://altice.simplecastaudio.com/758a36a0-c188-43d5-a887-6d2a055fd5fe/episodes/ffd00b6b-6b4e-45a5-9b2a-722987cd7944/audio/128/default.mp3?aid=rss_feed&awCollectionId=758a36a0-c188-43d5-a887-6d2a055fd5fe&awEpisodeId=ffd00b6b-6b4e-45a5-9b2a-722987cd7944&category=News%2CSociety+%26+Culture&episode_published_at=2026-09-11T06%3A52%3A59&episode_title=Face+%C3%A0+Face+%3A+Thierry+Breton+-+11%2F09&feed=0H53ly_3&network=&podcast_title=Face+%C3%A0+Face+",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/3c/5f/df/3c5fdf28-229e-8ccc-6593-3db3ba828fb3/mza_17819452586033601617.jpg/600x600bb.jpg",
+     "date": "2026-09-11T06:52:59.000Z",
+     "duration": 21
     }
    ]
   },
@@ -2927,6 +2935,20 @@
    ],
    "videos": [
     {
+     "id": "pJ26rpyXKzs",
+     "title": "🔵 Les candidats du système ont les millions, nous nous avons les convictions !",
+     "channel": "Nicolas Dupont-Aignan",
+     "date": "2026-12-26T16:00:15.000Z",
+     "own": true
+    },
+    {
+     "id": "HQk38szHDbQ",
+     "title": "Il ne vous reste que quelques jours pour nous aider à défendre vos idées !",
+     "channel": "Nicolas Dupont-Aignan",
+     "date": "2026-12-26T14:23:02.000Z",
+     "own": true
+    },
+    {
      "id": "FQVSh7OeSnk",
      "title": "Joyeux Noël à tous !",
      "channel": "Nicolas Dupont-Aignan",
@@ -2966,20 +2988,6 @@
      "title": "\"Quand est-ce que la campagne va enfin commencer ?\" · Sud Radio, 21/12/2026",
      "channel": "Nicolas Dupont-Aignan",
      "date": "2026-12-21T15:28:44.000Z",
-     "own": true
-    },
-    {
-     "id": "xwyalj44hmg",
-     "title": "Les sociétés d’autoroutes se sont assez gavées…",
-     "channel": "Nicolas Dupont-Aignan",
-     "date": "2026-12-21T07:00:39.000Z",
-     "own": true
-    },
-    {
-     "id": "MZd3cBqW1VM",
-     "title": "\"Présidentielle 2027 : parlons enfin des vrais sujets !\" · BFM TV, 18/12/2026",
-     "channel": "Nicolas Dupont-Aignan",
-     "date": "2026-12-20T16:33:36.000Z",
      "own": true
     }
    ],
@@ -3118,14 +3126,6 @@
    },
    "news": [
     {
-     "title": "Saar s’est entretenu secrètement avec Le Pen en septembre après des décennies de boycott israélien",
-     "url": "https://www.i24news.tv/fr/actu/international/europe/140212-les-juifs-invites-a-descendre-a-auschwitz",
-     "source": "i24NEWS",
-     "excerpt": "\"Notre pays ne peut être mis à genoux par un blocus économique\", affirme le porte-parole des Gardiens de la révolution 11:56 \"Notre pays ne peut être mis à genoux par un blocus économique\", affirme le ...",
-     "image": "https://www.bing.com/th?id=ONUT.JNP2xrBKT8rYjmyxBCKr1w&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-25T23:03:00.000Z"
-    },
-    {
      "title": "Sylvain Durif",
      "url": "https://www.i24news.tv/fr/tags/sylvain-durif",
      "source": "i24NEWS",
@@ -3159,11 +3159,11 @@
     },
     {
      "title": "La face sombre de Sylvain Durif, le « Christ cosmique »",
-     "url": "https://www.msn.com/fr-fr/divertissement/g%C3%A9n%C3%A9ral/la-face-sombre-de-sylvain-durif-le-christ-cosmique/vi-AA2kdV9z",
-     "source": "Dailymotion",
+     "url": "https://fr.news.yahoo.com/face-sombre-sylvain-durif-christ-175208264.html",
+     "source": "Yahoo Actualités",
      "excerpt": "Il se fait appeler le « Christ cosmique » ou encore le « Pape Pierre ». Depuis 2012, Sylvain Durif est devenu un mème sur internet où il s’est rendu célèbre, notamment grâce à ses propos sur les extra ...",
-     "image": "https://www.bing.com/th?id=ONUT.ySkt0-AmIlS8BxMpAw6kVA&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-23T09:30:07.000Z"
+     "image": "https://www.bing.com/th?id=ONUT.Ihrj9ynUftV7cvHdy3i1vQ&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-23T01:53:00.000Z"
     },
     {
      "title": "EXCLU VIDÉO – Nicolas Dupont-Aignan les larmes aux yeux face à Sam Zirah : le maire d’Yerres raconte son enfance difficile, “Je me suis engagé en politique parce que ...",
@@ -3196,6 +3196,14 @@
      "excerpt": "Pas une semaine sans une nouvelle candidature à l'élection présidentielle. Pourtant, l'écrasante majorité de ces candidats n'a aucune chance d'accéder au second tour. Sont-elles alors vraiment indispe ...",
      "image": "https://www.bing.com/th?id=ONUT.DFROr-a4cThz9nt-L6ca2A&pid=News&w=800&h=450&c=14",
      "date": "2026-12-19T02:01:00.000Z"
+    },
+    {
+     "title": "Présidentielle 2027 : Sylvain Durif veut « naturaliser » les médicaments",
+     "url": "https://www.lemoniteurdespharmacies.fr/profession/socio-professionnel/presidentielle-2027-sylvain-durif-veut-naturaliser-les-medicaments",
+     "source": "Le Moniteur des pharmacies",
+     "excerpt": "Candidat déclaré à l’élection présidentielle de 2027, Sylvain Durif, autoproclamé « Grand Monarque », prône une médecine naturelle et gratuite, remet en cause la vaccination et entend interdire certai ...",
+     "image": "https://www.bing.com/th?id=ONUT.uami0dn6Kst7u70x5yjSeQ&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-18T07:41:00.000Z"
     }
    ],
    "videos": [
@@ -3690,6 +3698,22 @@
    },
    "news": [
     {
+     "title": "\"Faute morale\" : Raphaël Glucksmann tancé dans une tribune pour avoir mis sur le même plan Le Pen et Mélenchon",
+     "url": "https://www.laprovence.com/article/elections/1973289698484314/faute-morale-raphael-glucksmann-tance-dans-une-tribune-pour-avoir-mis-sur-le-meme-plan-le-pen-et-melenchon",
+     "source": "La Provence",
+     "excerpt": "\"Faute morale\" : Raphaël Glucksmann tancé dans une tribune pour avoir mis sur le même plan Le Pen et Mélenchon ...",
+     "image": "https://www.bing.com/th?id=ONUT.WCZH_UYVHA42NB3eVzPmlA&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T12:04:00.000Z"
+    },
+    {
+     "title": "Vidéo IA contre vidéo IA, les soutiens de Raphaël Glucksmann répondent à ceux de François Hollande",
+     "url": "https://www.lefigaro.fr/flash-actu/video-ia-contre-video-ia-les-soutiens-de-raphael-glucksmann-repondent-a-ceux-de-francois-hollande-20261226",
+     "source": "Le Figaro",
+     "excerpt": "Un certain Léonblumfan est coupable d’avoir produit plusieurs vidéos dont l’une fait prendre à Glucksmann les traits d’Harry Potter.",
+     "image": "https://www.bing.com/th?id=ONUT.VY70mLN3kH53AEIh1zCokA&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T08:53:00.000Z"
+    },
+    {
      "title": "Accord Mélenchon-Tondelier pour la présidentielle 2027 : après avoir claqué la porte des Écologistes, un ancien élu de Nice se range derrière Raphaël Glucksmann",
      "url": "https://www.nicematin.com/societe/politique/accord-melenchon-tondelier-pour-la-presidentielle-2027-apres-avoir-claque-la-porte-des-ecologistes-un-ancien-elu-de-nice-se-range-derriere-raphael-glucksmann-10778685",
      "source": "Nice-Matin",
@@ -3768,56 +3792,48 @@
      "excerpt": "Ce samedi 19 décembre à Gramat a été dévoilé le comité départemental qui sera en charge de la campagne de Raphaël Glucksmann pour l'élection présidentielle de 2027. Motivé, ce comité, composé de membr ...",
      "image": "https://www.bing.com/th?id=ONUT.L-tJTS9aNZs9bATEBRyWhw&pid=News&w=800&h=450&c=14",
      "date": "2026-12-23T03:31:00.000Z"
-    },
-    {
-     "title": "\"C'est bon pour les sondages\" : Raphaël Glucksmann soutenu par Amine Kessaci et Bernard Cazeneuve",
-     "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-c-est-bon-pour-les-sondages-raphael-glucksmann-soutenu-par-amine-kessaci-et-bernard-cazeneuve-l-analyse-de-christophe-barbier-2484333.html",
-     "source": "TF1 INFO",
-     "excerpt": "[VIDÉO] Raphaël Glucksmann fait de plus en plus parler de lui. Il a récemment reçu le soutien d'Amine Kessaci ainsi que celui de Bernard Cazeneuve. Christophe Barbier, éditorialiste politique LCI, ana ...",
-     "image": null,
-     "date": "2026-12-23T02:16:00.000Z"
-    },
-    {
-     "title": "Présidentielle 2027 : l’élection avancée d’une semaine, Raphaël Glucksmann «prend acte», Jean-Luc Mélenchon furieux",
-     "url": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
-     "source": "Libération",
-     "excerpt": "L’ancienne ministre, soutien de Gabriel Attal, a souligné vendredi sur franceinfo les appels du pied du maire de Cannes à l’endroit de Sarah Knafo, vice-présidente de Reconquête.",
-     "image": "https://www.bing.com/th?id=ONUT.ZaWykO5wWufZU33d1c3X5g&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-23T01:45:00.000Z"
     }
    ],
    "videos": [],
    "posts": [
     {
+     "text": "Après la Finlande, la Pologne. \n\nQue faudra-t-il pour comprendre la nature de la menace qui pèse sur l’Europe?\n\nAlors que la guerre menace, la France ne peut pas se donner à des candidats qui la soumettront à Poutine.",
+     "image": null,
+     "date": "2026-12-26T20:54:34.726Z",
+     "likes": 121,
+     "reposts": 50,
+     "url": "https://bsky.app/profile/raphaelglucksmann.bsky.social/post/3n5lymy44nk2k"
+    },
+    {
      "text": "C’est l’enjeu existentiel des semaines et des mois qui viennent.",
      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tp4h6s2oey6byfx6d7d6qhhv/bafkreie6hujzhyc6qg3en7sjp6fegpj6a3ok2yi3szj2iges56byyw45yq",
      "date": "2026-12-25T19:20:57.832Z",
-     "likes": 355,
-     "reposts": 150,
+     "likes": 455,
+     "reposts": 188,
      "url": "https://bsky.app/profile/raphaelglucksmann.bsky.social/post/3n5jcwnxhjs2x"
     },
     {
      "text": "Nous devons être intraitables. \n\nChaque agression russe est un test. Et chaque fois que nos dirigeants se cantonnent à des condamnations verbales, Poutine comprend qu’il peut aller plus loin.",
      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tp4h6s2oey6byfx6d7d6qhhv/bafkreifqhgqt3cby75pxlymzbrmjn2qrolxjpvninsy6upeqztd2qxe5a4",
      "date": "2026-12-25T14:17:46.412Z",
-     "likes": 395,
-     "reposts": 133,
+     "likes": 406,
+     "reposts": 136,
      "url": "https://bsky.app/profile/raphaelglucksmann.bsky.social/post/3n5iryjbksc2x"
     },
     {
      "text": "En ce réveillon, je tenais à vous écrire ces quelques mots pour vous parler de cette fraternité française que nous devons raviver et cultiver ensemble.\n\nJoyeux Noël à toutes et tous !",
      "image": null,
      "date": "2026-12-24T20:56:08.814Z",
-     "likes": 239,
-     "reposts": 74,
+     "likes": 243,
+     "reposts": 76,
      "url": "https://bsky.app/profile/raphaelglucksmann.bsky.social/post/3n5gxrwvygs25"
     },
     {
      "text": "Ça suffit.\n\nIl est temps que ces attaques abjectes et massives contre @kessaciamine1.bsky.social prennent fin.\n\nIl est temps que ces appels au meurtre soient punis.\n\nIl est temps, aussi, que les mafias n’aient plus de comptes sur @X.",
      "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tp4h6s2oey6byfx6d7d6qhhv/bafkreic3mwrj5qlijb3l7elitow26gipovscl7zlyjxnp2kj4ij7auefaa",
      "date": "2026-12-24T11:23:44.720Z",
-     "likes": 247,
-     "reposts": 78,
+     "likes": 250,
+     "reposts": 82,
      "url": "https://bsky.app/profile/raphaelglucksmann.bsky.social/post/3n5fxsftj322z"
     },
     {
@@ -3827,14 +3843,6 @@
      "likes": 111,
      "reposts": 29,
      "url": "https://bsky.app/profile/raphaelglucksmann.bsky.social/post/3n5eeq7pcnc25"
-    },
-    {
-     "text": "Merci @kessaciamine1.bsky.social \nTu es le visage du courage et de la dignité. Ton soutien m’honore et me va droit au cœur.\nNous allons lutter ensemble. Et gagner ensemble.",
-     "image": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tp4h6s2oey6byfx6d7d6qhhv/bafkreih7cs3w3baurobnyh4araco6cdlvlcpyj4wew4bh4oum7nawuxteu",
-     "date": "2026-12-22T14:51:57.394Z",
-     "likes": 276,
-     "reposts": 87,
-     "url": "https://bsky.app/profile/raphaelglucksmann.bsky.social/post/3n5bciuu5zk23"
     }
    ],
    "podcasts": [
@@ -4050,7 +4058,7 @@
      "url": "https://www.midilibre.fr/2026/12/12/plein-de-gens-ne-veulent-pas-du-duel-rn-lfi-assure-le-socialiste-jerome-guedj-de-passage-a-montpellier-13700455.php",
      "source": "Midi Libre",
      "excerpt": "Jérôme Guedj, porte-parole socialiste de Raphaël Glucksmann était à Montpellier ce samedi matin pour rencontrer des électeurs et mobiliser les militants.",
-     "image": "https://www.bing.com/th?id=ONUT.D1rWv2y5_z8T3QqOxuQSWQ&pid=News&w=800&h=450&c=14",
+     "image": null,
      "date": "2026-12-12T11:04:00.000Z"
     },
     {
@@ -4203,6 +4211,46 @@
    },
    "news": [
     {
+     "title": "François Hollande surprend avec une vidéo énigmatique façon Retour vers le futur : un premier pas vers la présidentielle 2027 ?",
+     "url": "https://www.closermag.fr/politique/francois-hollande-surprend-avec-une-video-enigmatique-facon-retour-vers-le-futur-un-premier-pas-vers-la-presidentielle-2027-3676695",
+     "source": "Closer",
+     "excerpt": "Le 25 décembre dernier, François Hollande a surpris ses abonnés avec une vidéo surprenante sur X. Dans le style Retour vers le futur, les images peuvent prêter à confusion sur sa possible candidature ...",
+     "image": null,
+     "date": "2026-12-26T10:00:00.000Z"
+    },
+    {
+     "title": "Présidentielle 2027 : Hollande joue avec le temps et les nerfs de la gauche",
+     "url": "https://www.parlons-politique.fr/actualite-nationale/presidentielle-2027-hollande-glucksmann-gauche_33692/",
+     "source": "parlons-politique",
+     "excerpt": "Une vidéo de Noël aux allures de bande-annonce présidentielle, un plaidoyer en faveur de son quinquennat quelques jours plus tôt : toujours pas candidat, François Hollande multiplie les signaux pour 2 ...",
+     "image": "https://www.bing.com/th?id=ONUT.81MqIvFFjEQloQcR3ryhoA&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T08:54:00.000Z"
+    },
+    {
+     "title": "Vidéo IA contre vidéo IA, les soutiens de Raphaël Glucksmann répondent à ceux de François Hollande",
+     "url": "https://www.lefigaro.fr/flash-actu/video-ia-contre-video-ia-les-soutiens-de-raphael-glucksmann-repondent-a-ceux-de-francois-hollande-20261226",
+     "source": "Le Figaro",
+     "excerpt": "Un certain Léonblumfan est coupable d’avoir produit plusieurs vidéos dont l’une fait prendre à Glucksmann les traits d’Harry Potter.",
+     "image": "https://www.bing.com/th?id=ONUT.VY70mLN3kH53AEIh1zCokA&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T08:53:00.000Z"
+    },
+    {
+     "title": "\"Joyeux Noël\" : François Hollande partage une rare photo de Jeanne, la fille d'Émilie Broussouloux et Thomas Hollande",
+     "url": "https://www.voici.fr/celebrites/joyeux-noel-francois-hollande-partage-une-rare-photo-de-jeanne-la-fille-d-emilie-broussouloux-et-thomas-hollande-833112",
+     "source": "Voici",
+     "excerpt": "François Hollande a dévoilé un tendre moment de complicité avec sa petite-fille Jeanne à l’occasion de Noël. Le 25 décembre, l’ancien chef de l’État a partagé sur Instagram une photo pleine de douceur ...",
+     "image": null,
+     "date": "2026-12-26T06:29:00.000Z"
+    },
+    {
+     "title": "François Hollande partage un adorable souvenir de Noël avec sa petite-fille à qui il transmet son amour pour la cuisine",
+     "url": "https://www.parismatch.com/francois-hollande-partage-adorable-souvenir-noel-avec-sa-petite-fille-qui-il-transmet-son-amour-pour-cuisine-3KdrKk0fcpQDnuafCP41L3",
+     "source": "Paris Match",
+     "excerpt": "L’heure était également aux réjouissances et moments en famille pour François Hollande. L’ex-président de la République a célébré Noël entouré de ses proches et n’a pas manqué d’en partager un aperçu ...",
+     "image": "https://www.bing.com/th?id=ONUT.M1KcyjOLjxYzYsRfpF4nOA&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T05:27:00.000Z"
+    },
+    {
      "title": "Présidentielle 2027 : «l'IA devient un véritable élément de cette campagne» souligne Bruno Cautrès",
      "url": "https://www.europe1.fr/societe/presidentielle-2027-lia-devient-un-veritable-element-de-cette-campagne-souligne-bruno-cautres-1264057",
      "source": "Europe 1",
@@ -4228,35 +4276,19 @@
     },
     {
      "title": "Présidentielle : François Hollande publie une vidéo IA de vœux « Retour vers le futur »",
-     "url": "https://www.msn.com/fr-fr/actualite/other/pr%C3%A9sidentielle-fran%C3%A7ois-hollande-publie-une-vid%C3%A9o-ia-de-v%C5%93ux-retour-vers-le-futur/ar-AA2kmCo4",
+     "url": "https://www.nouvelobs.com/politique/20261226.OBS310286/presidentielle-francois-hollande-publie-une-video-ia-de-v-ux-retour-vers-le-futur.html",
      "source": "L'Obs",
-     "excerpt": "Un ancien président de retour vers son passé : le toujours pas déclaré candidat a reposté une vidéo où il retourne en 2017... parler à son moi passé.",
-     "image": "https://www.bing.com/th?id=ONUT.6ohcxCfvs--rW8M5v1g4UQ&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-26T03:05:20.000Z"
+     "excerpt": "Un ancien président de retour vers son passé : le toujours pas déclaré candidat a reposté une vidéo où il retourne en 2017... parler à son moi passé.",
+     "image": "https://www.bing.com/th?id=ONUT.zbMt4QOa1_AqKu2wKhtyeQ&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T03:05:00.000Z"
     },
     {
      "title": "François Hollande main dans la main avec sa petite-fille Jeanne âgée de 7 ans : un duo complice en cuisine pour préparer les fêtes de Noël en famille",
-     "url": "https://www.msn.com/fr-fr/actualite/other/fran%C3%A7ois-hollande-main-dans-la-main-avec-sa-petite-fille-jeanne-%C3%A2g%C3%A9e-de-7-ans-un-duo-complice-en-cuisine-pour-pr%C3%A9parer-les-f%C3%AAtes-de-no%C3%ABl-en-famille/ar-AA2kmAAb",
+     "url": "https://www.gala.fr/politique/francois-hollande-main-dans-la-main-avec-sa-petite-fille-jeanne-agee-de-7-ans-un-duo-complice-en-cuisine-pour-preparer-les-fetes-de-noel-en-famille-20261226",
      "source": "Gala",
      "excerpt": "PHOTO - François Hollande a célébré les fêtes de Noël en famille, comme en témoigne la photo qu’il a partagée sur Instagram, ce vendredi 25 décembre. L’ancien président a dévoilé un beau moment de com ...",
-     "image": "https://www.bing.com/th?id=ONUT.LygCGSAdfePjod4ReFuReA&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-26T02:41:12.000Z"
-    },
-    {
-     "title": "« Je viens de 2026 et la situation est critique » : François Hollande remonte le temps façon « Retour vers le futur », cap sur 2027",
-     "url": "https://www.letribunaldunet.fr/politique/hollande-parodie-video-ia-remonte-le-temps-2027.html",
-     "source": "Tribunal Du Net",
-     "excerpt": "Pour Noël, François Hollande a partagé un clip IA parodiant « Retour vers le futur », qui le ramène à l'Élysée en 2017. Un message tourné vers 2027.",
-     "image": "https://www.bing.com/th?id=ONUT.tG666_GsRD8pQnXGY7FrBA&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-26T00:56:00.000Z"
-    },
-    {
-     "title": "Dans un pastiche kitsch de «Retour vers le futur», François Hollande se rêve en sauveur de la France",
-     "url": "https://bamada.net/dans-un-pastiche-kitsch-de-retour-vers-le-futur-francois-hollande-se-reve-en-sauveur-de-la-france",
-     "source": "Bamada.net",
-     "excerpt": "François Hollande a partagé vendredi une vidéo de Noël aux allures de clip de campagne, inspirée de la trilogie «Retour vers le futur». L’ancien président socialiste, qui ne s’est pas déclaré candidat ...",
-     "image": "https://www.bing.com/th?id=ONUT.Aj9nioW6xvoWOzwAg01ZjQ&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-26T00:24:00.000Z"
+     "image": "https://www.bing.com/th?id=ONUT.wf8V0Z9yCsGn1xa24FCqUQ&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T02:41:00.000Z"
     },
     {
      "title": "Vidéo : François Hollande en Renault 5 Turbo façon Retour vers le futur pour 2027",
@@ -4273,30 +4305,6 @@
      "excerpt": "Le dessinateur et caricaturiste Chaunu croque au quotidien l’actualité française et internationale pour Ouest-France. Aujourd’hui, il évoque François Hollande alors que l’ancien président a partagé ce ...",
      "image": "https://www.bing.com/th?id=ONUT.Un98Rco2aOBcC1N8EHFhAg&pid=News&w=800&h=450&c=14",
      "date": "2026-12-25T21:30:00.000Z"
-    },
-    {
-     "title": "François Hollande partage un adorable souvenir de Noël avec sa petite-fille à qui il transmet son amour pour la cuisine",
-     "url": "https://www.parismatch.com/francois-hollande-partage-adorable-souvenir-noel-avec-sa-petite-fille-qui-il-transmet-son-amour-pour-cuisine-3KdrKk0fcpQDnuafCP41L3",
-     "source": "Paris Match",
-     "excerpt": "L’heure était également aux réjouissances et moments en famille pour François Hollande. L’ex-président de la République a célébré Noël entouré de ses proches et n’a pas manqué d’en partager un aperçu ...",
-     "image": "https://www.bing.com/th?id=ONUT.M1KcyjOLjxYzYsRfpF4nOA&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-25T15:26:00.000Z"
-    },
-    {
-     "title": "François Hollande partage une vidéo humoristique à la «Retour vers le futur» pour souhaiter un joyeux Noël aux Français",
-     "url": "https://www.cnews.fr/france/2026-12-25/francois-hollande-partage-une-video-humoristique-la-retour-vers-le-futur-pour",
-     "source": "CNEWS",
-     "excerpt": "L'ancien président François Hollande s'est mis en scène dans sa vidéo humoristique à l'occasion des fêtes de Noël, dans un style propre à «Retour vers le futur».Un ...",
-     "image": "https://www.bing.com/th?id=ONUT.9DPqQL958J-8uk43ebS9rQ&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-25T14:55:00.000Z"
-    },
-    {
-     "title": "L’actualité vue par Chaunu : François Hollande, candidat surprise en 2027 ?",
-     "url": "https://www.lunion.fr/id848676/article/2026-12-25/lactualite-vue-par-chaunu-francois-hollande-candidat-surprise-en-2027",
-     "source": "L'Union",
-     "excerpt": "Chaunu, notre illustrateur et caricaturiste de presse, s’inspire au quotidien de l’actualité française et internationale pour proposer à notre journal un dessin.",
-     "image": "https://www.bing.com/th?id=ONUT.VFnfIsr_4ZC8qZF6iaB5jw&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-25T14:35:00.000Z"
     }
    ],
    "videos": [],
@@ -4327,15 +4335,6 @@
     }
    ],
    "podcasts": [
-    {
-     "title": "Du foie gras halal ? François Hollande de retour à l’Élysée ? Teddy Riner s’interpose | Bassem On Live du 25 décembre 2026",
-     "show": "Bassem On Live",
-     "url": "https://podcasts.apple.com/fr/podcast/du-foie-gras-halal-fran%C3%A7ois-hollande-de-retour-%C3%A0/id6821548459?i=1000809495941&uo=4",
-     "audio": "https://traffic.megaphone.fm/APO7057585574.mp3",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c5/5c/4d/c55c4d7a-dab1-6992-6651-0c009c392adc/mza_4858908543806215644.jpg/600x600bb.jpg",
-     "date": "2026-12-26T11:28:38.000Z",
-     "duration": 115
-    },
     {
      "title": "François Hollande : peut-on encore promettre aux Français de changer leur vie ?",
      "show": "SPHERE5",
@@ -4416,6 +4415,15 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a7/e6/de/a7e6de29-60ac-7c27-e508-d5987333443b/mza_13013466046666996660.jpeg/600x600bb.jpg",
      "date": "2026-05-07T12:02:15.000Z",
      "duration": 37
+    },
+    {
+     "title": "Le logement, au cœur des fractures françaises",
+     "show": "Un président devrait écouter ça",
+     "url": "https://podcasts.apple.com/fr/podcast/le-logement-au-c%C5%93ur-des-fractures-fran%C3%A7aises/id1770773375?i=1000758930309&uo=4",
+     "audio": "https://sphinx.acast.com/p/open/s/66f56a51995c57f56e38972d/e/69ce9887ac25e4bf661ea0c6/media.mp3",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a7/e6/de/a7e6de29-60ac-7c27-e508-d5987333443b/mza_13013466046666996660.jpeg/600x600bb.jpg",
+     "date": "2026-04-02T22:00:00.000Z",
+     "duration": 39
     }
    ]
   },
@@ -4468,6 +4476,22 @@
    },
    "news": [
     {
+     "title": "Qui est Anasse Kazib, le cheminot candidat à la présidentielle 2027 ?",
+     "url": "https://stephanelarue.com/qui-est-anasse-kazib-le-cheminot-candidat-a-la-presidentielle-2027/",
+     "source": "Stéphane Larue",
+     "excerpt": "Anasse Kazib, cheminot de 39 ans, est candidat de Révolution permanente à la présidentielle 2027 : parcours, propositions et course aux 500 parrainages.",
+     "image": "https://www.bing.com/th?id=ONUT.-AM8Lryeve2hQAFDf-V7Fg&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T05:59:00.000Z"
+    },
+    {
+     "title": "Présidentielle 2027 : ce que mesure le sondage Harris de décembre, et ses limites",
+     "url": "https://stephanelarue.com/presidentielle-2027-ce-que-mesure-le-sondage-harris-de-decembre-et-ses-limites/",
+     "source": "Stéphane Larue",
+     "excerpt": "Sondage présidentielle 2027 : les chiffres Toluna Harris Interactive de décembre, les seconds tours testés et la marge d'erreur expliquée.",
+     "image": "https://www.bing.com/th?id=ONUT.mJR6XWaisXetT-YVYCuyLw&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-25T12:00:00.000Z"
+    },
+    {
      "title": "La gauche au pouvoir à Saint-Denis et l’enjeu d’une politique indépendante : billet d’Anasse Kazib",
      "url": "https://www.revolutionpermanente.fr/La-gauche-au-pouvoir-a-Saint-Denis-et-l-enjeu-d-une-politique-independante-billet-d-Anasse-Kazib",
      "source": "Revolution Permanente",
@@ -4482,6 +4506,14 @@
      "excerpt": "Vendredi 11 décembre, le premier comité de campagne sarthois d'Anasse Kazib a réuni une cinquantaine de militant·es et sympathisant·es pour s'organiser et porter cette candidature communiste et révolu ...",
      "image": "https://www.bing.com/th?id=ONUT.Mqy7W3PvWApuRJ4HRadrIQ&pid=News&w=800&h=450&c=14",
      "date": "2026-12-15T06:25:00.000Z"
+    },
+    {
+     "title": "Riner, Hollande, Polony : quand connaîtra-t-on la liste officielle des candidats à la présidentielle ?",
+     "url": "https://www.lavoixdunord.fr/1758731/article/2026-11-27/presidentielle-2027-quand-connaitra-t-la-liste-officielle-des-candidats-l",
+     "source": "La Voix du Nord",
+     "excerpt": "Teddy Riner, Natacha Polony, Francis Lalanne… Le scrutin approche, tandis que les candidats déclarés s’empilent et chaque semaine semble réserver une nouvelle surprise. Cependant, se déclarer candidat ...",
+     "image": "https://www.bing.com/th?id=ONUT.sJ-8IR7EWXBckazCT6UiWw&pid=News&w=800&h=450&c=14",
+     "date": "2026-11-27T05:17:00.000Z"
     },
     {
      "title": "«C’était courtois, ils se sont bien marrés et c’était intéressant» : récit du dîner entre Jean-Luc Mélenchon et les grands patrons",
@@ -4717,8 +4749,16 @@
      "url": "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/",
      "source": "Linternaute.com",
      "excerpt": "Qui sont les candidats à la présidentielle 2027 et surtout combien seront-ils en avril prochain ? La liste à jour en décembre.",
-     "image": "https://www.bing.com/th?id=ONUT.1zpIaEHvXw4cqsYdJDTUIQ&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-25T15:29:00.000Z"
+     "image": null,
+     "date": "2026-12-26T12:12:00.000Z"
+    },
+    {
+     "title": "Qui est Anasse Kazib, le cheminot candidat à la présidentielle 2027 ?",
+     "url": "https://stephanelarue.com/qui-est-anasse-kazib-le-cheminot-candidat-a-la-presidentielle-2027/",
+     "source": "Stéphane Larue",
+     "excerpt": "Anasse Kazib, cheminot de 39 ans, est candidat de Révolution permanente à la présidentielle 2027 : parcours, propositions et course aux 500 parrainages.",
+     "image": "https://www.bing.com/th?id=ONUT.-AM8Lryeve2hQAFDf-V7Fg&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T05:59:00.000Z"
     },
     {
      "title": "EXCLU VIDÉO – Nicolas Dupont-Aignan les larmes aux yeux face à Sam Zirah : le maire d’Yerres raconte son enfance difficile, “Je me suis engagé en politique parce que ...",
@@ -4799,14 +4839,6 @@
      "excerpt": "Alors que le premier tour de l’élection présidentielle doit avoir lieu dimanche 18 avril 2027, plusieurs dizaines de candidats entendent briguer l’Élysée. La Nouvelle République a recensé les ...",
      "image": null,
      "date": "2026-11-20T02:48:00.000Z"
-    },
-    {
-     "title": "Présidentielle 2027 : d’Asselineau à Villepin, quels sont les 28 candidats actuellement en course ?",
-     "url": "https://www.nouvelobs.com/politique/20261120.OBS120289/presidentielle-2027-d-asselineau-a-villepin-quels-sont-les-32-candidats-actuellement-declares.html",
-     "source": "L'Obs",
-     "excerpt": "La course à la présidentielle est plus que jamais lancée ! Les candidats déclarés sont même déjà légion puisque 41 personnalités, de l’extrême gauche à l’extrême droite, ont d’ores et déjà annoncé ...",
-     "image": null,
-     "date": "2026-11-20T02:39:00.000Z"
     }
    ],
    "videos": [],
@@ -4950,7 +4982,7 @@
      "url": "https://www.oisehebdo.fr/2026/12/12/francis-lalanne-reunion-publique-chantilly-mairie-retire-salle/",
      "source": "Oise Hebdo",
      "excerpt": "La municipalité de Chantilly avait accepté de mettre une salle à la disposition de Lalanne. Mais elle ne savait pas que Dieudonné serait là.",
-     "image": "https://www.bing.com/th?id=ONUT.7bdb2q3sFwDFnOOn_vmQ4A&pid=News&w=800&h=450&c=14",
+     "image": null,
      "date": "2026-12-12T08:49:00.000Z"
     },
     {
@@ -4965,8 +4997,8 @@
      "title": "Actualités Francis Lalanne",
      "url": "https://actu.fr/tag/francis-lalanne",
      "source": "Actu.fr",
-     "excerpt": "Sur leur site, Dieudonné et Lalanne annoncent un meeting à Saint-Nazaire le mercredi 9 décembre 2026. Alors qu’aucun lieu n’est communiqué, un collectif demande son interdiction.",
-     "image": null,
+     "excerpt": "Article réservé aux abonnés Comment un hôtel de l'Oise a failli, malgré lui, accueillir un meeting de Francis Lalanne et Dieudonné ? L'hôtel Le Relais d'Aumale, à Orry-la-Ville, a connu une soirée agi ...",
+     "image": "https://www.bing.com/th?id=ONUT.IcLkjSgzF2XbhKIHMtCd4Q&pid=News&w=800&h=450&c=14",
      "date": "2026-12-10T16:00:00.000Z"
     },
     {
@@ -5122,6 +5154,14 @@
      "date": "2026-12-24T16:00:00.000Z"
     },
     {
+     "title": "Présidentielle à Ordiarp (Pyrénées-Atlantiques) : comment votre commune a-t-elle voté en 2022 ?",
+     "url": "https://www.sudouest.fr/pyrenees-atlantiques/ordiarp/presidentielle-a-ordiarp-pyrenees-atlantiques-comment-votre-commune-a-t-elle-vote-en-2022-32021893.php",
+     "source": "Sud Ouest",
+     "excerpt": "Les deux tours de l’élection présidentielle se tiendront les dimanches 18 avril et 2 mai 2027. Voici les résultats qu’avaient obtenus les candidats lors du dernier scrutin, en 2022, dans la commune d’ ...",
+     "image": null,
+     "date": "2026-12-24T14:01:00.000Z"
+    },
+    {
      "title": "Que devient Jean Lassalle ?",
      "url": "https://lessentieldeleco.fr/10008-que-devient-jean-lassalle/",
      "source": "lessentieldeleco",
@@ -5192,14 +5232,6 @@
      "excerpt": "Pour sauvegarder un article vous devez être connecté, vous pourrez ainsi les consulter sur tous vos appareils. Jean Lassalle a annoncé le lancement d’une cagnotte en ligne pour financer une éventuelle ...",
      "image": null,
      "date": "2026-07-15T02:08:00.000Z"
-    },
-    {
-     "title": "Présidentielle 2027 : Jean Lassalle lance une cagnotte pour l’aider à être candidat « contre le système »",
-     "url": "https://www.20minutes.fr/politique/4234002-20260710-presidentielle-2027-jean-lassalle-lance-cagnotte-aider-etre-candidat-contre-systeme",
-     "source": "20 Minutes",
-     "excerpt": "retour en politique•Jean Lassalle veut participer à la campagne présidentielle et se présenter en tant que candidat « contre le système ». Il lance une cagnotte pour financer cette troisième ...",
-     "image": null,
-     "date": "2026-07-10T08:33:00.000Z"
     }
    ],
    "videos": [],
@@ -5359,28 +5391,28 @@
    },
    "news": [
     {
-     "title": "Saar s’est entretenu secrètement avec Marine Le Pen en septembre après des décennies de boycott israélien",
-     "url": "https://www.msn.com/fr-xl/actualite/other/saar-s-est-entretenu-secr%C3%A8tement-avec-marine-le-pen-en-septembre-apr%C3%A8s-des-d%C3%A9cennies-de-boycott-isra%C3%A9lien/vi-AA2kmuoz",
-     "source": "Amazon S3",
-     "excerpt": "L’ancien ministre israélien des Affaires étrangères Gideon Saar a eu, plus tôt cette année, un entretien téléphonique secret avec Marine Le Pen, candidate d’extrême droite donnée favorite à l’élection ...",
-     "image": "https://www.bing.com/th?id=ONUT.AwOlRTG0KsqlkE_KtgtNiQ&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-26T00:03:34.000Z"
+     "title": "Raphaël Stainville : «Marine Le Pen résiste à tout, que ce soient les polémiques ou les condamnations»",
+     "url": "https://www.cnews.fr/videos/france/2026-12-26/raphael-stainville-marine-le-pen-resiste-tout-que-ce-soient-les-polemiques",
+     "source": "CNEWS",
+     "excerpt": "D'après Raphaël Stainville, il faut tirer des enseignements du classement des personnalités préférées des Français, notamment de Marine Le Pen.",
+     "image": "https://www.bing.com/th?id=ONUT.NDipaJYhtXSleupHhu4T7A&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T13:55:00.000Z"
     },
     {
-     "title": "Saar s’est entretenu secrètement avec Marine Le Pen après des décennies de boycott israélien",
-     "url": "https://www.msn.com/fr-xl/actualite/other/saar-s-est-entretenu-secr%C3%A8tement-avec-marine-le-pen-apr%C3%A8s-des-d%C3%A9cennies-de-boycott-isra%C3%A9lien/vi-AA2kmfuP",
-     "source": "Amazon S3",
-     "excerpt": "L’ancien ministre israélien des Affaires étrangères Gideon Saar a eu, plus tôt cette année, un entretien téléphonique secret avec Marine Le Pen, candidate d’extrême droite donnée favorite à l’élection ...",
-     "image": "https://www.bing.com/th?id=ONUT.JWm86sw7NJ5u9AAQbVeLBw&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-25T23:42:29.000Z"
+     "title": "Naïma M'Faddel : « Marine Le Pen dégage beaucoup d'empathie envers le peuple et les Français »",
+     "url": "https://www.msn.com/fr-fr/actualite/other/na%C3%AFma-mfaddel-marine-le-pen-d%C3%A9gage-beaucoup-dempathie-envers-le-peuple-et-les-fran%C3%A7ais/vi-AA2kofvk",
+     "source": "Dailymotion",
+     "excerpt": "D'après Naïma M'Faddel, essayiste, cela n'est pas étonnant que Marine Le Pen soit dans le Top 5 des personnalités préférées car elle dégage beaucoup d'empathie, ce que les Français aiment beaucoup.",
+     "image": "https://www.bing.com/th?id=ONUT.HibdhNvH2B4ZJCp1iud9VQ&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T12:23:55.000Z"
     },
     {
-     "title": "Présidentielle 2027 : l’avenir incertain d’Ambroise de Rancourt, artisan de la « normalisation » de Marine Le Pen",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/26/presidentielle-2027-l-avenir-incertain-d-ambroise-de-rancourt-artisan-de-la-normalisation-de-marine-le-pen_6825464_823448.html",
-     "source": "Le Monde",
-     "excerpt": "L’énarque passé par la gauche radicale est dépossédé de son rôle de coordinateur du programme du RN depuis la condamnation en appel de Marine Le Pen. Mis à l’écart, il a aussi été ciblé et perquisitio ...",
-     "image": "https://www.bing.com/th?id=ONUT.4HWL6sA8rVbEZ02-wn78Nw&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-25T16:01:00.000Z"
+     "title": "Raphaël Stainville : « Marine Le Pen résiste à tout, que ce soit les polémiques ou les condamnations »",
+     "url": "https://www.msn.com/fr-fr/actualite/other/rapha%C3%ABl-stainville-marine-le-pen-r%C3%A9siste-%C3%A0-tout-que-ce-soit-les-pol%C3%A9miques-ou-les-condamnations/vi-AA2knyea",
+     "source": "Dailymotion",
+     "excerpt": "D'après Raphaël Stainville, journaliste, il faut tirer des enseignements de ce classement, notamment en prenant compte qu'une bonne partie de ces personnalités sont de droite, comme Marine Le Pen ou J ...",
+     "image": "https://www.bing.com/th?id=ONUT.cskavZHA1qBnoSbrkIsHHg&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T11:44:37.000Z"
     },
     {
      "title": "Marine Le Pen aime les chats, mais le RN vote pour l’élevage intensif : l’extrême droite est-elle vraiment l’amie des animaux ?",
@@ -5397,14 +5429,6 @@
      "excerpt": "Après que la candidate du Rassemblement national à la présidentielle a comparé l’association à un \"ramassis de gauchistes\" la trouvant trop \"politisée\" et estimant qu’il fallait donc couper ses subven ...",
      "image": null,
      "date": "2026-12-25T01:16:00.000Z"
-    },
-    {
-     "title": "«Quand Jean-Luc Mélenchon veut transformer le repas de Noël en champ de bataille, Marine Le Pen joue l'apaisement», observe Yoann Usaï",
-     "url": "https://www.cnews.fr/france/2026-12-25/quand-jean-luc-melenchon-veut-transformer-le-repas-de-noel-en-champ-de-bataille",
-     "source": "CNEWS",
-     "excerpt": "«Quand Jean-Luc Mélenchon veut transformer le repas de Noël en champ de bataille, Marine Le Pen joue l'apaisement», a chargé Yoann Usaï ...",
-     "image": "https://www.bing.com/th?id=ONUT.DLRMnyZ11fFcZJ8_P4j8zQ&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-24T23:40:00.000Z"
     },
     {
      "title": "Présidentielle 2027: David Lisnard décroche de notre baromètre des réseaux et retrouve la troisième place derrière Jean-Luc Mélenchon et Marine Le Pen",
@@ -5457,6 +5481,13 @@
    ],
    "videos": [
     {
+     "id": "AJySYCz3m7k",
+     "title": "Pas de fausses promesses",
+     "channel": "Marine Le Pen",
+     "date": "2026-12-26T20:00:24.000Z",
+     "own": true
+    },
+    {
      "id": "jjG8SOEvpPI",
      "title": "Je hais la guerre",
      "channel": "Marine Le Pen",
@@ -5504,13 +5535,6 @@
      "channel": "Marine Le Pen",
      "date": "2026-12-23T20:00:32.000Z",
      "own": true
-    },
-    {
-     "id": "tY0nJRj5iJg",
-     "title": "Venez manger chez nous !",
-     "channel": "Marine Le Pen",
-     "date": "2026-12-23T18:00:21.000Z",
-     "own": true
     }
    ],
    "posts": [],
@@ -5541,6 +5565,15 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/a3/69/94/a369944c-02cf-6d88-d59c-fab00dfb5138/mza_17073667076068032357.jpeg/600x600bb.jpg",
      "date": "2026-12-17T17:29:09.000Z",
      "duration": 42
+    },
+    {
+     "title": "UK PM’s 10-Year Plan Hinges On Cuts, Le Pen Embezzlement Blow, Tourists Chase Santa",
+     "show": "Bloomberg Daybreak: Europe Edition",
+     "url": "https://podcasts.apple.com/fr/podcast/uk-pms-10-year-plan-hinges-on-cuts-le-pen-embezzlement/id1663863397?i=1000807988816&uo=4",
+     "audio": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/c1b39a51-1327-40f8-ae83-af80014e0b5c/da716828-ccc0-44d2-bd1f-b523006f2a74/audio.mp3?utm_source=Podcast&in_playlist=8a433f03-1a96-430e-a3d0-af80014e0b7d",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts123/v4/46/01/33/460133ff-dcb9-09f0-b681-713ede457c81/mza_6106863297893112412.jpg/600x600bb.jpg",
+     "date": "2026-12-17T06:50:56.000Z",
+     "duration": 22
     },
     {
      "title": "Should Germany Ban the AfD and Can Anyone Stop Le Pen?",
@@ -5595,15 +5628,6 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/f2/e9/7d/f2e97d48-2015-3a7a-6dd1-b488949cc682/mza_890426613823343556.jpg/600x600bb.jpg",
      "date": "2026-12-09T14:00:00.000Z",
      "duration": 103
-    },
-    {
-     "title": "Une proposition pour la France : Marine Le Pen promets la gratuité des services bancaires et la rémunération des comptes courants - 09/12",
-     "show": "5/7 Le Morning RMC",
-     "url": "https://podcasts.apple.com/fr/podcast/une-proposition-pour-la-france-marine-le-pen-promets/id82344305?i=1000806501773&uo=4",
-     "audio": "https://altice.simplecastaudio.com/f6de81c5-36b8-49ec-8b7b-fa9537a79762/episodes/6cb50508-13cc-40a9-94f8-f42260103d7b/audio/128/default.mp3?aid=rss_feed&awCollectionId=f6de81c5-36b8-49ec-8b7b-fa9537a79762&awEpisodeId=6cb50508-13cc-40a9-94f8-f42260103d7b&category=News&episode_published_at=2026-12-09T05%3A53%3A48&episode_title=Une+proposition+pour+la+France+%3A+Marine+Le+Pen+promets+la+gratuit%C3%A9+des+services+bancaires+et+la+r%C3%A9mun%C3%A9ration+des+comptes+courants+-+09%2F12&feed=coSnnmjf&network=&podcast_title=5%2F7+Le+Morning+RMC",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/44/74/c8/4474c811-5732-315d-2d4e-8457288b015c/mza_15885743109387712989.jpg/600x600bb.jpg",
-     "date": "2026-12-09T05:53:48.000Z",
-     "duration": 3
     }
    ]
   },
@@ -5684,14 +5708,6 @@
      "date": "2026-09-10T07:00:00.000Z"
     },
     {
-     "title": "“Dès qu’on a vu que ça repartait, on s’est toutes inscrites sans hésiter” : à Gien, le Pass’Form refait bouger les seniors",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRkh5c1VlT3cyMHZINHBfRnI1ZXVKcE5rTTV2SmU3cktoakxxRjZScDd4TGVMM2JlSVpvay1hZnRfTWZULXRVb256US1kdm9sTVpHaXZ1amdvOUF0cG5LZXBFUXFqZGxmd2c0R2pfUVE5VDdqb0R5MnpwcjJqOS1kVGVhbGpvUkZhU3NEa3ZTSWRieXpZeFdOLUlFU2hsb2hSTTBwMHRxSk5Zem9xQXJGTkZSOGZZSUlaVUNTdXFhZ01HQ2xQNGJ6emVlLTU3SURvcDFrSDVoT3ZBd0ZzalppMTItNmdMbHlqakNubkZDbjk2R2NFOVVVR0ljMVU?oc=5",
-     "source": "La République du Centre",
-     "excerpt": null,
-     "image": null,
-     "date": "2026-10-13T07:00:00.000Z"
-    },
-    {
      "title": "Université populaire de Dieppe : six nouveaux rendez-vous en octobre",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQVpjbnRpWG1sTFh6cGpvVVBqUlczWjdJLV9JSzZYbmgxSm9qRkdKWnFnb1ZjYWpVUFRQU25PazhKRkNRQTkyNUNpam1jdmczekJGZTRwTXBjTmI0QjRqczF1bnVnTjl6SjQxWWRwZEd5SzIzOHJqLWFyRHNOQWt5N1FQTkZrMXdXWEtRUUlSZS1nRlBKeDNKTzZKd2x1QUdyMUtGTktsNFJNcWduUG9MQTdVS2xtSzk3LTVF?oc=5",
      "source": "Actu.fr",
@@ -5754,6 +5770,14 @@
      "excerpt": null,
      "image": null,
      "date": "2013-03-03T08:00:00.000Z"
+    },
+    {
+     "title": "Enquête sur le rapt d'Arlit : l'ex-otage Pierre Legrand se constitue partie civile",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVEFPTUtjMVdXQmpaU045M3N3XzQxQVg2UjNaQ21WamxmUjdRdlpJQ2RuaV9EeTl3eU1WMUtsQXRZTmx2V3BDcWtCVjdyVVlnQVpHMWxXVXQyQjVvVWtoX3JpN0FIOHBuUmZzSzh4d0g1VEMwRFM4QnNLZl92UC1fZERUSlREVUpqYWlXLTFMMTR2T0ZQQ2VsWUZSV25CWjZiaVBOTnRFcWZMMWdqTGFnNlVQSXMzOWprMkNlYmxTUzRYeHhhQU9Nb3FrQ1dOWlJwM0stQWdRTjdYQUE?oc=5",
+     "source": "Le Parisien",
+     "excerpt": null,
+     "image": null,
+     "date": "2013-11-15T08:00:00.000Z"
     }
    ],
    "videos": [],
@@ -5858,6 +5882,38 @@
    },
    "news": [
     {
+     "title": "Cyberattaque boostée à l’IA contre une banque centrale, victoire de David Lisnard… Ce qui pourrait tout changer en 2027 selon une banque suisse",
+     "url": "https://actu.orange.fr/monde/cyberattaque-boostee-a-l-ia-contre-une-banque-centrale-victoire-de-david-lisnard-ce-qui-pourrait-tout-changer-en-2027-selon-une-banque-suisse-l-express-via-6medias-CNT000002ujeyy.html",
+     "source": "Actualités – Orange",
+     "excerpt": "En 2027, une cyberattaque pourrait-elle faire plier une banque centrale ? C’est un des scénarios imaginés par la banque suisse Syz, alors que ces attaques se multiplient grâce à l’émergence d’intellig ...",
+     "image": null,
+     "date": "2026-12-26T10:40:00.000Z"
+    },
+    {
+     "title": "« Il va se dégonfler en janvier » : comment David Lisnard est devenu l’homme à abattre dans la course à l’Elysée",
+     "url": "https://www.lamontagne.fr/france-monde/actualites/il-va-se-degonfler-en-janvier-comment-david-lisnard-est-devenu-lhomme-a-abattre-dans-la-course-a-lelysee_15118315/",
+     "source": "La Montagne",
+     "excerpt": "Quantité négligeable dans les sondages il y a encore quelques mois, le candidat Nouvelle Énergie fait désormais trembler ses rivaux. Rançon de cette spectaculaire percée, le maire de Cannes concentre ...",
+     "image": "https://www.bing.com/th?id=ONUT.jMpe6p3awinPhauMeVuiBA&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T09:36:00.000Z"
+    },
+    {
+     "title": "David Lisnard courtise Sarah Knafo, qui se dit « toujours loyale » à Zemmour",
+     "url": "https://stephanelarue.com/david-lisnard-courtise-sarah-knafo-qui-se-dit-toujours-loyale-a-zemmour/",
+     "source": "Stéphane Larue",
+     "excerpt": "Sarah Knafo va-t-elle rejoindre David Lisnard ? Elle se dit loyale à Éric Zemmour. Les déclarations de chacun et la date limite des parrainages.",
+     "image": "https://www.bing.com/th?id=ONUT.gbL6fE00JGfidk4l26RBRA&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T08:01:00.000Z"
+    },
+    {
+     "title": "«Nous instaurerons un examen de passage en sixième» : David Lisnard envisage aussi trois filières dès la quatrième",
+     "url": "https://www.capital.fr/economie-politique/nous-instaurerons-un-examen-de-passage-en-sixieme-david-lisnard-envisage-aussi-trois-filieres-des-la-quatrieme-1532902",
+     "source": "Capital",
+     "excerpt": "David Lisnard ambitionne de faire de la France \"une superpuissance éducative\". Pour cela, le candidat à la présidentielle propose notamment de mettre en place un examen d'entrée en sixième ainsi que t ...",
+     "image": null,
+     "date": "2026-12-26T07:23:00.000Z"
+    },
+    {
      "title": "Fans de Javier Milei, ex-sarkozystes, macronistes déçus… Qui sont vraiment les soutiens de David Lisnard ?",
      "url": "https://www.lepoint.fr/politique/fans-de-javier-milei-ex-sarkozystes-macronistes-decus-qui-sont-vraiment-les-soutiens-de-david-DF37BOIFJNAPVKR3Q7QDYTBPC4/",
      "source": "Le Point",
@@ -5872,6 +5928,14 @@
      "excerpt": "Nouvelle Énergie se déploie dans l’Orne autour de Sophie Douvry, la maire d’Alençon qui se fait aussi relais départemental de David Lisnard. Elle organise une réunion publique.",
      "image": "https://www.bing.com/th?id=ONUT._dmWQP8L1uS1qCo1Jt7Vxw&pid=News&w=800&h=450&c=14",
      "date": "2026-12-26T01:22:00.000Z"
+    },
+    {
+     "title": "David Lisnard, l’homme qui faisait une force des attaques de ses adversaires",
+     "url": "https://atlantico.fr/article/rdv/david-lisnard-homme-qui-faisait-une-force-des-attaques-de-ses-adversaires-nouvelle-energie-lfi-melenchon-bayrou-macron-philippe-guaino-Hugues-Serraf",
+     "source": "Atlantico",
+     "excerpt": "Attaqué par LFI, le RN, François Bayrou et Henri Guaino, le candidat de Nouvelle Énergie refuse pourtant d’adoucir son projet pour élargir son camp.",
+     "image": "https://www.bing.com/th?id=ONUT.i-hg7fmooUchR9PHnQXHcw&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-25T23:05:00.000Z"
     },
     {
      "title": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
@@ -5890,12 +5954,12 @@
      "date": "2026-12-25T21:24:00.000Z"
     },
     {
-     "title": "David Lisnard, l’homme qui faisait une force des attaques de ses adversaires",
-     "url": "https://atlantico.fr/article/rdv/david-lisnard-homme-qui-faisait-une-force-des-attaques-de-ses-adversaires-nouvelle-energie-lfi-melenchon-bayrou-macron-philippe-guaino-Hugues-Serraf",
-     "source": "Atlantico",
-     "excerpt": "Attaqué par LFI, le RN, François Bayrou et Henri Guaino, le candidat de Nouvelle Énergie refuse pourtant d’adoucir son projet pour élargir son camp.",
-     "image": "https://www.bing.com/th?id=ONUT.i-hg7fmooUchR9PHnQXHcw&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-25T16:01:00.000Z"
+     "title": "David Lisnard le candidat surprise ? Ou comment fabriquer un candidat de toute presse ...",
+     "url": "https://www.agoravox.fr/tribune-libre/article/david-lisnard-le-candidat-surprise-274786",
+     "source": "AgoraVox",
+     "excerpt": "David Lisnard, le candidat surprise ? Ou comment fabriquer un candidat de toutes pièces… Découvrez comment des hommes de l'ombre (...) ...",
+     "image": "https://www.bing.com/th?id=ONUT.SfFKLiq3pM8_fRmLDmoQrg&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-25T20:29:00.000Z"
     },
     {
      "title": "«Fermer des chaînes» : David Lisnard renonce à privatiser France 2 et vise un milliard d'euros d'économies",
@@ -5906,55 +5970,36 @@
      "date": "2026-12-25T11:33:00.000Z"
     },
     {
-     "title": "Présidentielle 2027 : après avoir affolé les compteurs sur les réseaux sociaux, David Lisnard voit sa dynamique retomber",
-     "url": "https://www.ladepeche.fr/2026/12/25/presidentielle-2027-apres-avoir-affole-les-compteurs-sur-les-reseaux-sociaux-david-lisnard-voit-sa-dynamique-retomber-13719865.php",
-     "source": "La Dépêche",
-     "excerpt": "Après plusieurs semaines de forte exposition sur les réseaux sociaux, David Lisnard montre des signes de ralentissement. Selon un baromètre de l'agence Jin, la part des contenus positifs associés au m ...",
-     "image": "https://www.bing.com/th?id=ONUT._iHNQUuTXns2F0Wg0ecFYw&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-25T09:41:00.000Z"
-    },
-    {
      "title": "Présidentielle 2027 : après une ascension spectaculaire, David Lisnard voit son influence en ligne reculer",
      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-apres-une-ascension-spectaculaire-david-lisnard-voit-son-influence-en-ligne-reculer-25-12-2026-S37YNIYJCNBX7D4RHFSB4K6HNM.php",
      "source": "Le Parisien",
      "excerpt": "Selon un baromètre de l’agence Jin relayé par Politico, la popularité en ligne de David Lisnard s’effrite tandis que celles de Jean-Luc Méle ...",
      "image": "https://www.bing.com/th?id=ONUT.hWN5c2ohhj_o8QtNUA20pg&pid=News&w=800&h=450&c=14",
      "date": "2026-12-25T06:31:00.000Z"
-    },
-    {
-     "title": "Vœux de Noël 2026 : de François Hollande à Édouard Philippe en passant par David Lisnard, florilège entre DeLorean, sapin et arrière-pensées",
-     "url": "https://www.21news.be/voeux-de-noel-2026-de-francois-hollande-a-edouard-philippe-en-passant-par-david-lisnard-florilege-entre-delorean-sapin-et-arriere-pensees/",
-     "source": "21news",
-     "excerpt": "À moins de quatre mois du premier tour, la trêve attendra. Clip de science-fiction, banquet militant, jeux de société : les prétendants à l’Élysée, déclarés ou non, ont glissé un peu de campagne sous ...",
-     "image": "https://www.bing.com/th?id=ONUT.qWMxrJo2zm1kppa5oEr7VQ&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-25T06:31:00.000Z"
-    },
-    {
-     "title": "Proposition polémique de David Lisnard sur la Bretagne : « Ce découpage va tout à fait dans le sens des attentes des Bretons »",
-     "url": "https://www.ouest-france.fr/politique/david-lisnard/proposition-polemique-de-david-lisnard-sur-la-bretagne-ce-decoupage-va-tout-a-fait-dans-le-sens-des-attentes-des-bretons-a86a1204-febc-11f1-941a-fad2d65d6924",
-     "source": "Ouest-France",
-     "excerpt": "Courrier des lectrices et des lecteurs. « Le redécoupage des régions et des départements proposé par le candidat à la présidentielle David Lisnard vise à redonner une réelle liberté aux collectivités ...",
-     "image": "https://www.bing.com/th?id=ONUT.WAXqVCwsJduggaLR_k6Wjg&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-25T05:15:00.000Z"
-    },
-    {
-     "title": "Vacances d'été raccourcies, Toussaint à une semaine : ce que David Lisnard envisage pour le calendrier scolaire",
-     "url": "https://www.capital.fr/economie-politique/vacances-d-ete-raccourcies-toussaint-a-une-semaine-ce-que-david-lisnard-envisage-pour-le-calendrier-scolaire-1532889",
-     "source": "Capital",
-     "excerpt": "David Lisnard a avancé ses idées en matière d’éducation, au cours d’une interview accordée au média d’extrême droite Valeurs actuelles. Il propose notamment de raccourcir les vacances d’été et celles ...",
-     "image": null,
-     "date": "2026-12-25T03:51:00.000Z"
-    },
-    {
-     "title": "Présidentielle 2027: David Lisnard décroche de notre baromètre des réseaux et retrouve la troisième place derrière Jean-Luc Mélenchon et Marine Le Pen",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-decroche-de-notre-barometre-des-reseaux-et-retrouve-la-troisieme-place-derriere-jean-luc-melenchon-et-marine-le-pen_AN-202612250016.html",
-     "source": "BFMTV",
-     "excerpt": "Alors qu'il avait pris la tête de notre classement, établi en partenariat avec Backbone, le maire de Cannes retrouve la troisième place, derrière Jean-Luc Mélenchon et Marine Le Pen. Il est, cette sem ...",
-     "image": "https://www.bing.com/th?id=ONUT.kOpCbZh2xUFFDlBuYFLUnw&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-24T23:31:00.000Z"
     }
    ],
    "videos": [
+    {
+     "id": "PVe71yKMEQk",
+     "title": "« Il y aura un référendum pour retrouver la maîtrise des flux migratoires »",
+     "channel": "David Lisnard",
+     "date": "2026-12-26T19:38:16.000Z",
+     "own": true
+    },
+    {
+     "id": "i_m7Zd_NcFg",
+     "title": "Ne laisser personne dépendre à vie des guichets sociaux ou finir à la rue.",
+     "channel": "David Lisnard",
+     "date": "2026-12-26T17:10:08.000Z",
+     "own": true
+    },
+    {
+     "id": "MzzWDRCD3ko",
+     "title": "«  Je cherche vraiment à remettre le pays en ordre. »",
+     "channel": "David Lisnard",
+     "date": "2026-12-25T07:44:20.000Z",
+     "own": true
+    },
     {
      "id": "ZpapTI5HHXI",
      "title": "« Si l’État avait suivi l’exemple de notre ville, la dette et les impôts seraient bien moindres. »",
@@ -5989,31 +6034,19 @@
      "channel": "David Lisnard",
      "date": "2026-12-22T17:00:13.000Z",
      "own": true
-    },
-    {
-     "id": "tI55lxvemz8",
-     "title": "« la société n’a pas à subventionner ceux qui détruisent la société »",
-     "channel": "David Lisnard",
-     "date": "2026-12-22T15:00:35.000Z",
-     "own": true
-    },
-    {
-     "id": "YB8FBlyUwgs",
-     "title": "« Vous n'êtes pas un bot, vous n'êtes pas un algorithme, vous êtes un être vivant »",
-     "channel": "David Lisnard",
-     "date": "2026-12-22T13:04:57.000Z",
-     "own": true
-    },
-    {
-     "id": "x1zq7Ul3_FA",
-     "title": "🎄 DLIVE de Noël avec David Lisnard",
-     "channel": "David Lisnard",
-     "date": "2026-12-22T11:28:38.000Z",
-     "own": true
     }
    ],
    "posts": [],
    "podcasts": [
+    {
+     "title": "David Lisnard : « Plus on dit que son programme va trop loin, plus ça le renforce » assure Franz-Olivier Giesbert",
+     "show": "Esprits Libres",
+     "url": "https://podcasts.apple.com/fr/podcast/david-lisnard-plus-on-dit-que-son-programme-va-trop/id1434284249?i=1000809209452&uo=4",
+     "audio": "https://audio.audiomeans.fr/file/PcNCvtcnHj/0c1f4b14-1ac5-4ef4-b13d-0548da011aee.mp3?_=1798099206",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7f/33/4c/7f334c3c-25ae-3c92-87c8-1c467c6e83cc/mza_17597812409930060736.jpg/600x600bb.jpg",
+     "date": "2026-12-24T07:40:49.000Z",
+     "duration": 16
+    },
     {
      "title": "David Lisnard : meilleur candidat de la droite ? – 22/12",
      "show": "100% Mabrouk",
@@ -6051,6 +6084,15 @@
      "duration": 12
     },
     {
+     "title": "David Lisnard, le troisième homme qui s'impose ? – 19/12",
+     "show": "Fauvelle week-end",
+     "url": "https://podcasts.apple.com/fr/podcast/david-lisnard-le-troisi%C3%A8me-homme-qui-simpose-19-12/id6807428039?i=1000808437292&uo=4",
+     "audio": "https://altice.simplecastaudio.com/9e7d7ed9-614c-41e8-96bd-4adb88aabdc9/episodes/d58a0eae-64c4-4a28-a9b2-a0892bde3539/audio/128/default.mp3?aid=rss_feed&awCollectionId=9e7d7ed9-614c-41e8-96bd-4adb88aabdc9&awEpisodeId=d58a0eae-64c4-4a28-a9b2-a0892bde3539&category=News&episode_published_at=2026-12-19T20%3A52%3A21&episode_title=David+Lisnard%2C+le+troisi%C3%A8me+homme+qui+s%27impose+%3F+%E2%80%93+19%2F12&feed=GUhiRnz5&network=228028218708&podcast_title=Fauvelle+week-end",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/62/3d/d3/623dd356-1218-6aeb-c55b-3aa4dd532458/mza_6869208962313057974.jpg/600x600bb.jpg",
+     "date": "2026-12-19T20:52:21.000Z",
+     "duration": 12
+    },
+    {
      "title": "David Lisnard : il se passe, vraiment, quelque chose…",
      "show": "Catherine Nay - Les signatures d'Europe 1",
      "url": "https://podcasts.apple.com/fr/podcast/david-lisnard-il-se-passe-vraiment-quelque-chose/id427171070?i=1000808185941&uo=4",
@@ -6085,24 +6127,6 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a8/9d/d0/a89dd095-c52e-d2f9-b546-275a6926aa1f/mza_15115499258369962920.jpeg/600x600bb.jpg",
      "date": "2026-12-15T10:00:00.000Z",
      "duration": 222
-    },
-    {
-     "title": "David Lisnard : « Ses ennemis sont désarçonnés, son côté antisystème complique leurs critiques » analyse Cécile Cornudet",
-     "show": "Esprits Libres",
-     "url": "https://podcasts.apple.com/fr/podcast/david-lisnard-ses-ennemis-sont-d%C3%A9sar%C3%A7onn%C3%A9s-son-c%C3%B4t%C3%A9/id1434284249?i=1000807597129&uo=4",
-     "audio": "https://audio.audiomeans.fr/file/PcNCvtcnHj/18924dc8-42e5-4f51-b270-958381f200e9.mp3?_=1797321606",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/7f/33/4c/7f334c3c-25ae-3c92-87c8-1c467c6e83cc/mza_17597812409930060736.jpg/600x600bb.jpg",
-     "date": "2026-12-15T07:49:43.000Z",
-     "duration": 6
-    },
-    {
-     "title": "David Lisnard : candidat liberal ou illiberal ?",
-     "show": "C ce soir",
-     "url": "https://podcasts.apple.com/fr/podcast/david-lisnard-candidat-liberal-ou-illiberal/id1591633548?i=1000807566996&uo=4",
-     "audio": "https://api.octopus.saooti.com/podcast/download/3231375.mp3?origin=rss",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/8d/24/13/8d241344-2bba-ab79-840d-557abf4d3fef/mza_8951906296581372660.jpg/600x600bb.jpg",
-     "date": "2026-12-15T04:00:00.000Z",
-     "duration": 67
     }
    ]
   },
@@ -6136,6 +6160,14 @@
     "tiktok": null
    },
    "news": [
+    {
+     "title": "Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour (décembre 2026)",
+     "url": "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/",
+     "source": "Linternaute.com",
+     "excerpt": "Qui sont les candidats à la présidentielle 2027 et surtout combien seront-ils en avril prochain ? La liste à jour en décembre.",
+     "image": null,
+     "date": "2026-12-26T12:12:00.000Z"
+    },
     {
      "title": "Wohin fliehen die Progressiven, und wohin könnten sie gehen?",
      "url": "https://vreme.com/de/vesti/sns-mandic-radoicic-veselinovic-milosevic-karic/",
@@ -6175,14 +6207,6 @@
      "excerpt": "Au cours de la matinée de ce samedi 12 décembre, le Parti animaliste a mené une action, dans le boulevard de la Rochelle, dans le cadre de la ...",
      "image": "https://www.bing.com/th?id=ONUT.VYtQJRDZuZcMBi5XoIEcnA&pid=News&w=800&h=450&c=14",
      "date": "2026-12-14T09:59:00.000Z"
-    },
-    {
-     "title": "Une journée avec... le Parti animaliste, qui fait toutou pour peser à la présidentielle",
-     "url": "https://www.marianne.net/politique/une-journee-avec-le-parti-animaliste-qui-fait-toutou-pour-peser-a-la-presidentielle",
-     "source": "Marianne",
-     "excerpt": "Alors qu'une multitude de candidats à la présidentielle tentent d'exister et chassent les parrainages, « Marianne » a décidé de donner la parole à ceux que les médias invitent peu et que les instituts ...",
-     "image": null,
-     "date": "2026-12-12T00:00:00.000Z"
     },
     {
      "title": "La Rochelle : Mira Markovic, candidate du Parti animaliste à la présidentielle, attendue ce samedi lors d’une manifestation contre Pure Salmon",
@@ -6500,22 +6524,6 @@
      "date": "2026-12-24T06:43:21.000Z"
     },
     {
-     "title": "Présidentielle 2027 : après le changement des dates de l’élection, une députée LFI reproche à Macron de «retirer le droit de vote à 30.000 jeunes»",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-les-dates-avancees-d-une-semaine-une-decision-saluee-par-la-plupart-des-partis-sauf-lfi-et-les-ecologistes-20261224",
-     "source": "Le Figaro",
-     "excerpt": "Après la consultation des forces politiques ces derniers jours, l’Élysée a annoncé mercredi les nouvelles dates retenues pour le scrutin présidentiel. Le premier tour se tiendra le 11 avril, le second ...",
-     "image": "https://www.bing.com/th?id=ONUT.8x47S05KMokiWM0Eh1R56g&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-23T22:03:00.000Z"
-    },
-    {
-     "title": "Présidentielle 2027 : des militants de la Gauche républicaine et socialiste de Marseille lâchent Glucksmann pour Mélenchon",
-     "url": "https://www.humanite.fr/politique/emmanuel-maurel/presidentielle-2027-des-militants-de-la-gauche-republicaine-et-socialiste-de-marseille-lachent-glucksmann-pour-melenchon",
-     "source": "L'Humanité",
-     "excerpt": "Alors que le dirigeant de la Gauche républicaine et socialiste (GRS), Emmanuel Maurel, est l’un des porte-parole de Raphaël Glucksmann, des militants du département ont annoncé leur ...",
-     "image": "https://www.bing.com/th?id=ONUT.gMKDefGpRfKs0JHLQeO2jA&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-23T10:06:00.000Z"
-    },
-    {
      "title": "Primaire du PS : les premiers résultats",
      "url": "https://programmetv.ouest-france.fr/magazine/politique/le-20-27-m444225677/primaire-du-ps-les-premiers-resultats-c448373721/",
      "source": "programmetv.ouest-france",
@@ -6524,28 +6532,20 @@
      "date": "2026-12-17T22:31:00.000Z"
     },
     {
-     "title": "Règle d’or d’Emmanuel Macron : Sous quel président le déficit s’est-il le plus creusé ?",
-     "url": "https://www.20minutes.fr/politique/4265301-20261126-regle-or-emmanuel-macron-sous-president-deficit-plus-creuse",
-     "source": "20 Minutes",
-     "excerpt": "L'ironie de la règle d'or voulue par Emmanuel Macron n'a pas échappée à ses opposants qui le désignent comme «  le président qui a le plus creusé le déficit public » ...",
-     "image": null,
-     "date": "2026-11-25T22:02:00.000Z"
+     "title": "Primaire à gauche",
+     "url": "https://www.lemonde.fr/primaire-de-la-gauche/",
+     "source": "Le Monde",
+     "excerpt": "Toute l’actualité sur le sujet Primaire à gauche. Consultez l’ensemble des articles, reportages, directs, photos et vidéos de la rubrique Primaire à gauche publiés par Le Monde.",
+     "image": "https://www.bing.com/th?id=ONUT.ZNuUPUVEw1Ur_hwsAnOebA&pid=News&w=800&h=450&c=14",
+     "date": "2026-11-20T16:00:00.000Z"
     },
     {
-     "title": "Primaire sociale-démocrate : large victoire de Raphaël Glucksmann dès le premier tour",
-     "url": "https://fr.euronews.com/2026/10/12/primaire-sociale-democrate-large-victoire-de-raphael-glucksmann-des-le-premier-tour",
-     "source": "Euronews",
-     "excerpt": "En survolant la primaire avec plus de 66 %, l'eurodéputé Raphaël Glucksmann est désigné candidat de la social-démocratie à l'élection présidentielle française de 2027. Sur X, le vainqueur veut croire ...",
+     "title": "\"Et si Emmanuel Maurel était le vrai gagnant de la primaire social-démocrate ?\"",
+     "url": "https://www.marianne.net/politique/et-si-emmanuel-maurel-etait-le-vrai-gagnant-de-la-primaire-social-democrate",
+     "source": "Marianne",
+     "excerpt": "En remportant largement la primaire sociale-démocrate, Raphaël Glucksmann a gagné une bataille. Mais à gauche, la prochaine échéance ne se jouera peut-être pas uniquement dans les urnes. Elle se ...",
      "image": null,
-     "date": "2026-10-12T04:27:00.000Z"
-    },
-    {
-     "title": "Primaire de la gauche : largement élu dès le 1er tour, Raphaël Glucksmann sera le candidat socialiste à la présidentielle",
-     "url": "https://www.lindependant.fr/2026/10/11/primaire-de-la-gauche-largement-elu-des-le-1er-tour-raphael-glucksmann-sera-le-candidat-socialiste-a-la-presidentielle-13595975.php",
-     "source": "L'indépendant",
-     "excerpt": "Raphaël Glucksmann, candidat Place Publique, a remporté la primaire social-démocrate dès le premier tour, a annoncé dimanche le Parti socialiste. L’eurodéputé de 46 ans a obtenu 66,13 % des voix, ...",
-     "image": null,
-     "date": "2026-10-11T13:22:00.000Z"
+     "date": "2026-10-15T13:00:00.000Z"
     },
     {
      "title": "Primaire de la gauche : après la victoire de Raphaël Glucksmann, les mots d’Olivier Faure, Ségolène Royal, Jérôme Guedj et Emmanuel Maurel",
@@ -6578,6 +6578,30 @@
      "excerpt": "L’eurodéputé Place publique Raphaël Glucksmann est donné gagnant de la primaire de la gauche, qui s’est ouverte ce vendredi, devant Ségolène Royal, selon un sondage Harris Interactive. Le patron des ...",
      "image": null,
      "date": "2026-10-09T01:32:00.000Z"
+    },
+    {
+     "title": "Présidentielle 2027 - Sondage : Raphaël Glucksmann largement en tête, la surprise Ségolène Royal… Les premières indications de la primaire socialiste",
+     "url": "https://www.ladepeche.fr/2026/10/09/presidentielle-2027-sondage-raphael-glucksmann-largement-en-tete-la-surprise-segolene-royal-les-premieres-indications-de-la-primaire-socialiste-13592592.php",
+     "source": "Ladepeche.fr",
+     "excerpt": "l'essentiel Alors que le premier tour de la primaire socialiste s'est ouvert ce vendredi 9 octobre, un sondage livre les premières indications de ce vote. Raphaël Glucksmann et Ségolène Royal arrivent ...",
+     "image": null,
+     "date": "2026-10-08T23:48:00.000Z"
+    },
+    {
+     "title": "Présidentielle 2027 : tout savoir sur la primaire de la gauche dont le premier tour du scrutin s’achève ce dimanche",
+     "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-tout-savoir-sur-la-primaire-de-la-gauche-dont-le-scrutin-souvre-ce-vendredi-be46a46a-be67-11f1-b7db-555e86a524f6",
+     "source": "Ouest-France",
+     "excerpt": "Le parti socialiste, Place publique et la Gauche républicaine et socialiste organisent le départage des candidats à l’investiture sociale-démocrate. Le 1er tour de scrutin, lancé vendredi 9 octobre, s ...",
+     "image": null,
+     "date": "2026-10-08T22:30:00.000Z"
+    },
+    {
+     "title": "DÉCRYPTAGE. Présidentielle 2027 : indexer les salaires sur l'inflation... est-ce vraiment une bonne mesure pour le pouvoir d'achat ?",
+     "url": "https://www.ladepeche.fr/2026/10/05/decryptage-presidentielle-2027-indexer-les-salaires-sur-linflation-est-ce-vraiment-une-bonne-mesure-pour-le-pouvoir-dachat-13584728.php",
+     "source": "Ladepeche.fr",
+     "excerpt": "l'essentiel Proposée par Emmanuel Maurel et Olivier Faure lors de la primaire de la gauche, la réindexation des salaires sur l'inflation divise les économistes. Si elle promet de défendre le pouvoir d ...",
+     "image": null,
+     "date": "2026-10-05T12:16:00.000Z"
     }
    ],
    "videos": [
@@ -6800,6 +6824,14 @@
      "date": "2026-12-25T22:01:00.000Z"
     },
     {
+     "title": "Sur X, Jean-Luc Mélenchon candidat LFI à la présidentielle, déclare avoir atteint les 550.000 parrainages citoyens",
+     "url": "https://actu.orange.fr/videos/politique/sur-x-jean-luc-melenchon-candidat-lfi-a-la-presidentielle-declare-avoir-atteint-les-550-000-parrainages-citoyens-CNT000002uj77s.html",
+     "source": "Actualités – Orange",
+     "excerpt": "Sur X, Jean-Luc Mélenchon candidat LFI à la présidentielle, déclare avoir atteint les 550.000 parrainages citoyens.",
+     "image": null,
+     "date": "2026-12-25T09:19:00.000Z"
+    },
+    {
      "title": "Sondage : Jean-Luc Mélenchon, candidat le plus populaire à gauche",
      "url": "https://www.valeursactuelles.com/politique/sondage-jean-luc-melenchon-candidat-le-plus-populaire-a-gauche",
      "source": "Valeurs actuelles",
@@ -6830,14 +6862,6 @@
      "excerpt": "Tout ou presque semble opposer Raphaël Glucksmann et Jean-Luc Mélenchon. Pourtant, à la lecture des deux longs entretiens qu’ils ont accordés au Grand Continent sur leur façon d’exercer le pouvoir s’i ...",
      "image": "https://www.bing.com/th?id=ONUT.spPkKBcqHyoU8AHl6rF-ag&pid=News&w=800&h=450&c=14",
      "date": "2026-12-24T22:31:00.000Z"
-    },
-    {
-     "title": "Marine Le Pen, David Lisnard, Raphaël Glucksmann, Jean-Luc Mélenchon... Les candidats à la présidentielle s'adressent aux Français pour les traditionnels vœux de Noël",
-     "url": "https://actu.orange.fr/videos/politique/marine-le-pen-david-lisnard-raphael-glucksmann-jean-luc-melenchon-les-candidats-a-la-presidentielle-s-adressent-aux-francais-pour-les-traditionnels-v-ux-de-noel-CNT000002uj5af.html",
-     "source": "Actualités – Orange",
-     "excerpt": "Sur les réseaux, des candidats à la présidentielle se sont adressés aux Français aux Français pour les traditionnels vœux de Noël.",
-     "image": null,
-     "date": "2026-12-24T22:30:00.000Z"
     },
     {
      "title": "Présidentielle 2027 : David Lisnard en tête d'un classement politique, Jean-Luc Mélenchon parmi les personnalités les plus rejetées",
@@ -6949,24 +6973,6 @@
    "posts": [],
    "podcasts": [
     {
-     "title": "\" Tout destin est cousu d'enfance \" - Jean-Luc Mélenchon [7/11]",
-     "show": "Destins Extraordinaires",
-     "url": "https://podcasts.apple.com/fr/podcast/tout-destin-est-cousu-denfance-jean-luc-m%C3%A9lenchon-7-11/id1763486936?i=1000809180152&uo=4",
-     "audio": "https://audio.audiomeans.fr/file/PcNCvtcnHj/0b7da086-6894-42f1-bce6-50b8a168519e.mp3?_=1797517433",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/4a/0f/c2/4a0fc238-98f3-c267-3236-9d4b8f1582b2/mza_5169969092174106082.jpg/600x600bb.jpg",
-     "date": "2026-12-24T04:00:00.000Z",
-     "duration": 12
-    },
-    {
-     "title": "\" Tout destin est cousu d'enfance \" - Jean-Luc Mélenchon [7/11]",
-     "show": "Toute l'actualité en temps réel avec Europe 1",
-     "url": "https://podcasts.apple.com/fr/podcast/tout-destin-est-cousu-denfance-jean-luc-m%C3%A9lenchon-7-11/id426148852?i=1000809181961&uo=4",
-     "audio": "https://audio.audiomeans.fr/file/PcNCvtcnHj/0b7da086-6894-42f1-bce6-50b8a168519e.mp3?_=1797517433&ps=ef5725f5-4ed2-46cb-a8de-dd21d78789d4",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/1b/89/fe/1b89fef3-f7e0-ed8e-25dd-5adc31f62c9d/mza_12233917717939110032.jpg/600x600bb.jpg",
-     "date": "2026-12-24T04:00:00.000Z",
-     "duration": 12
-    },
-    {
      "title": "Meeting de Jean-Luc Mélenchon à Capesterre-Belle-Eau",
      "show": "La parole de Jean-Luc Mélenchon",
      "url": "https://podcasts.apple.com/fr/podcast/meeting-de-jean-luc-m%C3%A9lenchon-%C3%A0-capesterre-belle-eau/id1896897041?i=1000808308244&uo=4",
@@ -7037,6 +7043,24 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b0/a7/5b/b0a75b18-718c-0835-3492-c489b41f6c08/mza_9695566067655040029.jpg/600x600bb.jpg",
      "date": "2026-12-07T12:04:17.000Z",
      "duration": 24
+    },
+    {
+     "title": "Meeting de Jean-Luc Mélenchon au Havre",
+     "show": "La parole de Jean-Luc Mélenchon",
+     "url": "https://podcasts.apple.com/fr/podcast/meeting-de-jean-luc-m%C3%A9lenchon-au-havre/id1896897041?i=1000806000123&uo=4",
+     "audio": "https://podcast.lfi-monde.org/jlm-fr/G_SLHQgnbGk.mp3",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b0/a7/5b/b0a75b18-718c-0835-3492-c489b41f6c08/mza_9695566067655040029.jpg/600x600bb.jpg",
+     "date": "2026-12-05T16:56:55.000Z",
+     "duration": 131
+    },
+    {
+     "title": "Conférence de Jean-Luc Mélenchon à Berlin",
+     "show": "La parole de Jean-Luc Mélenchon",
+     "url": "https://podcasts.apple.com/fr/podcast/conf%C3%A9rence-de-jean-luc-m%C3%A9lenchon-%C3%A0-berlin/id1896897041?i=1000805009031&uo=4",
+     "audio": "https://podcast.lfi-monde.org/jlm-fr/EzPlwo39AJ8.mp3",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/b0/a7/5b/b0a75b18-718c-0835-3492-c489b41f6c08/mza_9695566067655040029.jpg/600x600bb.jpg",
+     "date": "2026-11-27T23:27:18.000Z",
+     "duration": 110
     }
    ]
   },
@@ -7074,6 +7098,14 @@
     "tiktok": null
    },
    "news": [
+    {
+     "title": "Candidats à la présidentielle 2027 : la liste des candidats déclarés à jour (décembre 2026)",
+     "url": "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/",
+     "source": "Linternaute.com",
+     "excerpt": "Qui sont les candidats à la présidentielle 2027 et surtout combien seront-ils en avril prochain ? La liste à jour en décembre.",
+     "image": null,
+     "date": "2026-12-26T12:12:00.000Z"
+    },
     {
      "title": "EXCLU VIDÉO – Nicolas Dupont-Aignan les larmes aux yeux face à Sam Zirah : le maire d’Yerres raconte son enfance difficile, “Je me suis engagé en politique parce que ...",
      "url": "https://www.gala.fr/politique/exclu-video-nicolas-dupont-aignan-les-larmes-aux-yeux-face-a-sam-zirah-le-maire-d-yerres-raconte-son-enfance-difficile-je-me-suis-engage-en-politique-parce-que-je-ne-voulais-pas-que-les-femmes-vivent-ce-qu-a-vecu-ma-mere-20261221",
@@ -7185,8 +7217,8 @@
      "url": "https://www.linternaute.com/actualite/politique/10536198-candidats-a-la-presidentielle-la-liste-des-candidats-declares-pour-2027-a-jour-decembre-2026/",
      "source": "Linternaute.com",
      "excerpt": "Qui sont les candidats à la présidentielle 2027 et surtout combien seront-ils en avril prochain ? La liste à jour en décembre.",
-     "image": "https://www.bing.com/th?id=ONUT.1zpIaEHvXw4cqsYdJDTUIQ&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-25T15:29:00.000Z"
+     "image": null,
+     "date": "2026-12-26T12:12:00.000Z"
     },
     {
      "title": "La Gen Z prend le pouvoir ! | 28 minutes | ARTE",
@@ -7230,9 +7262,9 @@
     },
     {
      "title": "Oubliez Teddy Riner, Natacha Polony et Glucksmann, à 20 ans, il est le plus jeune candidat à l'élection présidentielle de 2027",
-     "url": "https://www.msn.com/fr-be/actualite/other/oubliez-teddy-riner-natacha-polony-et-glucksmann-%C3%A0-20-ans-il-est-le-plus-jeune-candidat-%C3%A0-l-%C3%A9lection-pr%C3%A9sidentielle-de-2027/ar-AA2jhAWR",
+     "url": "https://www.msn.com/fr-fr/actualite/other/oubliez-teddy-riner-natacha-polony-et-glucksmann-%C3%A0-20-ans-il-est-le-plus-jeune-candidat-%C3%A0-l%C3%A9lection-pr%C3%A9sidentielle-de-2027/ar-AA2jhNDD",
      "source": "Melty",
-     "excerpt": "Oubliez Teddy Riner, Natacha Polony et Glucksmann ! À 20 ans, il est le plus jeune candidat à l'élection présidentielle de 2027.La course à la présidentielle a démarré. À l'annonce de la candidature d ...",
+     "excerpt": "Oubliez Teddy Riner, Natacha Polony et Glucksmann ! À 20 ans, il est le plus jeune candidat à l'élection présidentielle de 2027. La course à la présidentielle a démarré. À l'annonce de la candidature ...",
      "image": null,
      "date": "2026-12-10T10:00:23.000Z"
     },
@@ -7382,20 +7414,20 @@
    },
    "news": [
     {
+     "title": "Edouard Philippe, le candidat qui ne veut pas séduire : \"Il ne sait pas porter de masque\"",
+     "url": "https://www.lexpress.fr/politique/edouard-philippe-le-candidat-qui-ne-veut-pas-seduire-il-ne-sait-pas-porter-de-masque-THWCSQ2HPFC7PC7M3UHSGDKGSQ/",
+     "source": "L'Express",
+     "excerpt": "De ses agacements sporadiques à son refus de toute démarche de séduction, le maire du Havre avance sans filtre dans la campagne.",
+     "image": "https://www.bing.com/th?id=ONUT.y1u4b3BsboiaisdjUEigZw&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T08:00:00.000Z"
+    },
+    {
      "title": "Retraite à 65 ans et 45 ans de cotisation : Édouard Philippe défend son projet pour éviter une crise financière",
      "url": "https://www.melty.fr/societe/retraite-a-65-ans-et-45-ans-de-cotisation-edouard-philippe-defend-son-projet-pour-eviter-une-crise-financiere-2371798.html",
      "source": "Melty",
      "excerpt": "Le 29 septembre 2026, Édouard Philippe dévoile une retraite à 65 ans et 45 ans de cotisation pour éviter, dit-il, une crise financière majeure. Mais derrière les chiffres et la capitalisation, l’impac ...",
      "image": "https://www.bing.com/th?id=ONUT.L8u9MKdBAsUMyLMLJ3tsIg&pid=News&w=800&h=450&c=14",
      "date": "2026-12-26T02:41:00.000Z"
-    },
-    {
-     "title": "Le style d’Édouard Philippe, « techno » et trop froid, est-il un frein dans sa campagne présidentielle ?",
-     "url": "https://www.msn.com/fr-fr/actualite/other/le-style-d-%C3%A9douard-philippe-techno-et-trop-froid-est-il-un-frein-dans-sa-campagne-pr%C3%A9sidentielle/ar-AA2klt8l",
-     "source": "Le HuffPost",
-     "excerpt": "Le candidat Horizons, à la peine dans les sondages après avoir longtemps été l’un des favoris pour 2027, espère reprendre du poil de la bête en janvier.",
-     "image": "https://www.bing.com/th?id=ONUT.WsAqr0CTw70lOSpBc4_tDw&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-26T01:36:00.000Z"
     },
     {
      "title": "\"Il ne sait pas draguer\" : Edouard Philippe, l'homme qui rêvait d'être président sans être candidat",
@@ -7658,6 +7690,14 @@
      "date": "2026-12-11T01:43:00.000Z"
     },
     {
+     "title": "Florian Philippot, candidat à la présidentielle",
+     "url": "https://www.msn.com/fr-fr/actualite/other/florian-philippot-candidat-%C3%A0-la-pr%C3%A9sidentielle/vi-AA2jlir2",
+     "source": "Dailymotion",
+     "excerpt": "Tous les jours, actualité, débats et bonne humeur rythment L'Heure des pros. Ce vendredi, Pascal Praud reçoit Florian Philippot, candidat à la présidentielle.",
+     "image": null,
+     "date": "2026-12-11T01:39:53.000Z"
+    },
+    {
      "title": "Ce que l'on sait des messages antisémites relayés sur les comptes Facebook de Jean-Luc Mélenchon",
      "url": "https://www.franceinfo.fr/politique/melenchon/ce-que-l-on-sait-des-messages-antisemites-relayes-sur-les-comptes-facebook-de-jean-luc-melenchon_8323215.html",
      "source": "France Info",
@@ -7688,20 +7728,12 @@
      "excerpt": "Alors que Teddy Riner a annoncé sa candidature à l’élection présidentielle de 2027, Florian Philippot, lui aussi candidat, était l’invité de «L’Heure des Pros». Le président des Patriotes a évoqué la ...",
      "image": null,
      "date": "2026-11-10T03:57:00.000Z"
-    },
-    {
-     "title": "Présidentielle 2027 : qui est Sébastien Chenu, le proche de Marine Le Pen nommé à la tête des députés RN ?",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-sebastien-chenu-remplace-marine-le-pen-a-la-tete-du-groupe-rn-a-lassemblee-26-10-2026-HTTJRL76HBEENGLVDAFXJOPNPM.php",
-     "source": "Le Parisien",
-     "excerpt": "Sébastien Chenu, l’heureux élu. « Je suis nommé président du groupe du Rassemblement national à l’Assemblée nationale », a-t-il annoncé sur son compte Instagram ce week-end alors que le congrès du ...",
-     "image": null,
-     "date": "2026-10-26T08:05:00.000Z"
     }
    ],
    "videos": [
     {
      "id": "_H0cwAMQeqQ",
-     "title": "« Macron se prend pour Biden ! » : coup de folie à l’Élysée !",
+     "title": "Entrée en guerre : coup de folie à l’Élysée !",
      "channel": "FLORIAN PHILIPPOT",
      "date": "2026-12-26T13:00:22.000Z",
      "own": true
@@ -8359,12 +8391,12 @@
    },
    "news": [
     {
-     "title": "J’en ai pleuré : Fadella Ouidef, qui a reçu Bruno Retailleau avec David Pujadas, raconte l'enfer qu’elle vit depuis l’émission",
-     "url": "https://www.msn.com/fr-be/actualite/other/j-en-ai-pleur%C3%A9-fadella-ouidef-qui-a-re%C3%A7u-bruno-retailleau-avec-david-pujadas-raconte-lenfer-qu-elle-vit-depuis-l-%C3%A9mission/ar-AA2kmqu7",
-     "source": "Public.fr",
-     "excerpt": "Depuis son dîner avec Bruno Retailleau devant les caméras de David Pujadas, Fadella Ouidef dénonce un cyberharcèlement et porte plainte contre CNews.",
-     "image": "https://www.bing.com/th?id=ONUT.xxsgGCfxxfSfcsw1TKwWug&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-26T02:30:04.000Z"
+     "title": "Insultée sur CNews après son dîner avec Bruno Retailleau, Fadella Ouidef porte plainte contre la chaine",
+     "url": "https://www.msn.com/fr-fr/actualite/other/insult%C3%A9e-sur-cnews-apr%C3%A8s-son-d%C3%AEner-avec-bruno-retailleau-fadella-ouidef-porte-plainte-contre-la-chaine/ar-AA2kngnK",
+     "source": "Télé Star",
+     "excerpt": "Après son dîner filmé avec Bruno Retailleau à Marseille, Fadella Ouidef dénonce des insultes et du cyberharcèlement. Elle a déposé plainte contre CNews, selon Le Parisien.",
+     "image": "https://www.bing.com/th?id=ONUT.yDMC1_NM0ryp0ODMLbMabg&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T08:00:44.000Z"
     },
     {
      "title": "\"Il aurait dû leur chier à la gueule\" : La militante qui a reçu Bruno Retailleau dans l'émission de David Pujadas porte plainte contre CNews après des propos entendus à l ...",
@@ -8372,7 +8404,15 @@
      "source": "Puremédias",
      "excerpt": "Fadella Ouidef dénonce une vague de cyberharcèlement après avoir invité Bruno Retailleau à sa table dans l'émission de David Pujadas.",
      "image": "https://www.bing.com/th?id=ONUT.JpYgV9whRlmRMb1-1qbXbw&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-25T16:01:00.000Z"
+     "date": "2026-12-26T06:00:00.000Z"
+    },
+    {
+     "title": "« J’en ai pleuré » : Fadella Ouidef, qui a reçu Bruno Retailleau avec David Pujadas, raconte l'enfer qu’elle vit depuis l’émission",
+     "url": "https://www.msn.com/fr-fr/actualite/other/j-en-ai-pleur%C3%A9-fadella-ouidef-qui-a-re%C3%A7u-bruno-retailleau-avec-david-pujadas-raconte-l-enfer-qu-elle-vit-depuis-l-%C3%A9mission/ar-AA2kmPGU",
+     "source": "Public.fr",
+     "excerpt": "Depuis son dîner avec Bruno Retailleau devant les caméras de David Pujadas, Fadella Ouidef dénonce un cyberharcèlement et porte plainte contre CNews.",
+     "image": "https://www.bing.com/th?id=ONUT.SG04Oeryq7f19Z62aC7Pvw&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T02:30:04.000Z"
     },
     {
      "title": "Faut-il inscrire les racines judéo-chrétiennes de la France dans la Constitution, comme le suggère Bruno Retailleau ?",
@@ -8445,14 +8485,6 @@
      "excerpt": "Pour la 3e  fois en deux ans, Bruno Retailleau s’arrête à Belfort. Comme candidat à la présidentielle, cette fois. À la salle des fêtes, il a ...",
      "image": "https://www.bing.com/th?id=ONUT._tzzCP82NoaqCIiBL80JRw&pid=News&w=800&h=450&c=14",
      "date": "2026-12-22T09:01:00.000Z"
-    },
-    {
-     "title": "\"Il aurait dû leur ch*** à la gueule\" : micro ouvert sur CNews, Erik Tegnér aurait insulté la famille qui a reçu Bruno Retailleau",
-     "url": "https://www.public.fr/il-aurait-du-leur-ch-a-la-gueule-micro-ouvert-sur-cnews-erik-tegner-aurait-insulte-la-famille-qui-a-recu-bruno-retailleau",
-     "source": "Public.fr",
-     "excerpt": "Erik Tegnér pensait-il son micro coupé ? Sur CNews, une insulte visant les hôtes marseillais de Bruno Retailleau aurait été entendue à l’antenne.",
-     "image": "https://www.bing.com/th?id=ONUT.Q01oHELy47xX9pxkh9FUpg&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-22T05:15:00.000Z"
     }
    ],
    "videos": [
@@ -8648,6 +8680,78 @@
    },
    "news": [
     {
+     "title": "Présidentielle 2027 : les ambitions politiques de Teddy Riner font réagir en Guadeloupe",
+     "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-les-ambitions-politiques-de-teddy-riner-font-reagir-en-guadeloupe-1770899.html",
+     "source": "la1ere.franceinfo",
+     "excerpt": "De retour en Guadeloupe pour une visite de deux jours, Teddy Riner revient cette fois en tant que candidat à l’élection présidentielle. Accueilli chaleureusement à l’aéroport Maryse Condé, le quintupl ...",
+     "image": "https://www.bing.com/th?id=ONUT.SGNKnpF_t6hojDqNanWq3A&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T13:16:00.000Z"
+    },
+    {
+     "title": "En Guadeloupe, Teddy Riner doit transformer les urgences de l’eau et de la vie chère en réponses politiques concrètes",
+     "url": "https://www.parlons-politique.fr/elections/en-guadeloupe-teddy-riner-doit-transformer-les-urgences-de-leau-et-de-la-vie-chere-en-reponses-politiques-concretes_33706/",
+     "source": "parlons-politique",
+     "excerpt": "En visite en Guadeloupe, Teddy Riner tient son premier meeting présidentiel et rencontre élus, acteurs économiques et habitants. L’eau et le coût de la vie placent ses ambitions ultramarines face à de ...",
+     "image": "https://www.bing.com/th?id=ONUT.E7-jXG-zuNNwwMeR1yQh4Q&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T10:50:00.000Z"
+    },
+    {
+     "title": "En campagne, Teddy Riner, candidat à l'élection présidentielle, est arrivé en Guadeloupe, sa terre natale",
+     "url": "https://www.msn.com/fr-fr/actualite/other/en-campagne-teddy-riner-candidat-%C3%A0-l%C3%A9lection-pr%C3%A9sidentielle-est-arriv%C3%A9-en-guadeloupe-sa-terre-natale/vi-AA2knLor",
+     "source": "BFMTV",
+     "excerpt": "Le candidat à l'élection présidentielle Teddy Riner a annoncé qu'il tiendra ce samedi 26 décembre son premier meeting de campagne en Guadeloupe, sa terre natale. Teddy Riner a eu droit à un \"grand acc ...",
+     "image": "https://www.bing.com/th?id=ONUT.2yy6oysvH5aOLeQsTq89Qg&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T10:46:57.000Z"
+    },
+    {
+     "title": "Teddy Riner est arrivé en Guadeloupe, où il doit tenir le premier meeting de sa campagne présidentielle",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/teddy-riner-est-arrive-en-guadeloupe-ou-il-doit-tenir-le-premier-meeting-de-sa-campagne-presidentielle_AV-202612260216.html",
+     "source": "BFMTV",
+     "excerpt": "Le candidat à la présidentielle Teddy Riner est arrivé en Guadeloupe ce samedi soir. Il prévoit un grand meeting puis des rencontres avec des habitants.",
+     "image": "https://www.bing.com/th?id=ONUT.EE3letHysdIDIM24q_8Hsg&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T10:42:00.000Z"
+    },
+    {
+     "title": "Teddy Riner s'interpose dans une bagarre à Saint-Ouen",
+     "url": "https://www.franceinfo.fr/sports/judo/teddy-riner/teddy-riner-s-interpose-dans-une-bagarre-a-saint-ouen_8345378.html",
+     "source": "France Info",
+     "excerpt": "Teddy Riner est intervenu pour stopper un bagarre en pleine rue, une séquence publiée sur les réseaux sociaux par l’influenceur Aqababe vendredi 25 décembre. Le candidat à la présidentielle, attendu e ...",
+     "image": "https://www.bing.com/th?id=ONUT.TnjalAWb4rTPt-mFCofs1g&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T10:17:00.000Z"
+    },
+    {
+     "title": "“Je ne savais pas que j’étais filmé” : Teddy Riner s’interpose pour stopper une bagarre en pleine rue",
+     "url": "https://www.7sur7.be/monde/je-ne-savais-pas-que-jetais-filme-teddy-riner-sinterpose-pour-stopper-une-bagarre-en-pleine-rue~aa2c32f5/",
+     "source": "7sur7.be",
+     "excerpt": "Une vidéo publiée par le blogueur Aqababe montre Teddy Riner en train d’intervenir pour arrêter une bagarre entre deux personnes devant un restaurant de Saint-Ouen, en région parisienne. Le candidat à ...",
+     "image": "https://www.bing.com/th?id=ONUT._pWpVx-XKWZgrPYSGDRRKQ&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T08:59:00.000Z"
+    },
+    {
+     "title": "Vie chère, eau, insécurité... au programme de la visite de Teddy Riner en Guadeloupe ce week-end",
+     "url": "https://la1ere.franceinfo.fr/guadeloupe/vie-chere-eau-insecurite-au-programme-de-la-visite-de-teddy-riner-en-guadeloupe-ce-week-end-1770848.html",
+     "source": "la1ere.franceinfo",
+     "excerpt": "Attendu en Guadeloupe ce samedi 26 décembre 2026, Teddy Riner entame une visite de deux jours dans le cadre de sa campagne pour l’élection présidentielle de 2027. Au-delà de son meeting au Gosier, le ...",
+     "image": "https://www.bing.com/th?id=ONUT.3NlX82uTL8ruDMqTXIrShw&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T07:04:00.000Z"
+    },
+    {
+     "title": "Teddy Riner en Guadeloupe : meeting, vie chère et accès à l’eau au programme du week-end",
+     "url": "https://entrevue.fr/presidentielle-2027/teddy-riner-en-guadeloupe-meeting-vie-chere-et-acces-a-leau-au-programme/",
+     "source": "Entrevue",
+     "excerpt": "Teddy Riner doit tenir un meeting samedi 26 décembre à An Fon La, avant une journée de déplacements consacrée aux préoccupations ...",
+     "image": "https://www.bing.com/th?id=ONUT.7sr74rzKR70nx7Vg-J3CVw&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T06:20:00.000Z"
+    },
+    {
+     "title": "Teddy Riner, candidat à la Présidentielle, intervient pour séparer deux hommes lors d’une bagarre",
+     "url": "https://www.linfo.re/france/societe/teddy-riner-candidat-a-la-presidentielle-intervient-pour-separer-deux-hommes-lors-d-une-bagarre",
+     "source": "Linfo.re",
+     "excerpt": "Une vidéo montrant Teddy Riner intervenir lors d’une altercation entre deux hommes circule sur les réseaux sociaux depuis ce vendredi 25 décembre. Le judoka, candidat à l’élection présidentielle, a co ...",
+     "image": "https://www.bing.com/th?id=ONUT.sRUKIs0Fd6g1eVeDey2T-g&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T05:45:00.000Z"
+    },
+    {
      "title": "Présidentielle 2027 : Teddy Riner intervient pour calmer une bagarre",
      "url": "https://www.linternaute.com/actualite/politique/11338543-presidentielle-2027-teddy-riner-intervient-pour-calmer-une-bagarre/",
      "source": "Linternaute.com",
@@ -8662,86 +8766,6 @@
      "excerpt": "Moins d’une heure après la trêve de Noël, la Russie a relancé ses attaques sur la capitale ukrainienne ; une grande battue est organisée en Meurthe-et-Moselle pour retrouver une jeune fille de 15 ans ...",
      "image": "https://www.bing.com/th?id=ONUT.0l9_QJWtLNLiAanUHc0W1Q&pid=News&w=800&h=450&c=14",
      "date": "2026-12-26T04:04:00.000Z"
-    },
-    {
-     "title": "Teddy Riner s'interpose lors d'une bagarre à Saint-Ouen : coup de com' pour la présidentielle 2027 ou acte sincère ?",
-     "url": "https://www.closermag.fr/politique/teddy-riner-sinterpose-lors-dune-bagarre-a-saint-ouen-coup-de-com-pour-la-presidentielle-2027-ou-acte-sincere-3676682",
-     "source": "Closer",
-     "excerpt": "À Saint-Ouen, le 25 décembre, Teddy Riner a séparé deux hommes qui se battaient. La vidéo a relancé les soupçons de mise en scène, que le candidat à l'Élysée dément.",
-     "image": null,
-     "date": "2026-12-26T04:00:00.000Z"
-    },
-    {
-     "title": "Teddy Riner promet à France-Antilles de régler le problème de l’eau en Guadeloupe en moins de trois ans",
-     "url": "https://www.msn.com/fr-fr/actualite/other/teddy-riner-promet-%C3%A0-france-antilles-de-r%C3%A9gler-le-probl%C3%A8me-de-l-eau-en-guadeloupe-en-moins-de-trois-ans/ar-AA2kmvLb",
-     "source": "Politique Matin",
-     "excerpt": "Dans France-Antilles du 25 décembre 2026, Teddy Riner se donne moins de trois ans pour résoudre les difficultés d’accès à l’eau en Guadeloupe s’il est élu. Il réserve le détail de ses propositions pou ...",
-     "image": "https://www.bing.com/th?id=ONUT.hMKvSWFVjJ864BkMWt47kw&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-26T03:18:59.000Z"
-    },
-    {
-     "title": "Teddy Riner, ça sent la fin",
-     "url": "https://www.msn.com/fr-fr/actualite/news/teddy-riner-%C3%A7a-sent-la-fin/ar-AA2kmUFo",
-     "source": "Sports.fr",
-     "excerpt": "Teddy Riner tente de donner un second souffle à sa campagne présidentielle. Trop maladroitement pour pouvoir aller jusqu'au bout ?",
-     "image": "https://www.bing.com/th?id=ONUT.rCe8E_K_Xjg3k9in20-GFQ&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-26T02:00:43.000Z"
-    },
-    {
-     "title": "« Je ne savais pas que j’étais filmé » : Teddy Riner sépare deux hommes en pleine rue, des internautes crient à la bagarre montée",
-     "url": "https://www.letribunaldunet.fr/politique/teddy-riner-bagarre-saint-ouen-mise-en-scene.html",
-     "source": "Tribunal Du Net",
-     "excerpt": "Filmé en train de séparer deux hommes à Saint-Ouen le jour de Noël, Teddy Riner est soupçonné de mise en scène. Le candidat répond sur X.",
-     "image": "https://www.bing.com/th?id=ONUT.BfWh6lMtfRWWqEg-gfmiUQ&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-26T01:51:00.000Z"
-    },
-    {
-     "title": "VIDEO. Présidentielle 2027 : Teddy Riner filmé en train de séparer deux hommes prêts à se battre dans une rue de Saint-Ouen",
-     "url": "https://www.sudouest.fr/sport/judo/teddy-riner/video-presidentielle-2027-teddy-riner-filme-en-train-de-separer-deux-hommes-prets-a-se-battre-dans-une-rue-de-saint-ouen-32033595.php",
-     "source": "Sud Ouest",
-     "excerpt": "Une vidéo publiée sur X montre le judoka et candidat à la présidentielle Teddy Riner s’interposer dans un début de bagarre entre deux hommes, à Saint-Ouen ...",
-     "image": "https://www.bing.com/th?id=ONUT.OH34MBAl1_1gqE1dEzfBYQ&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-26T00:32:00.000Z"
-    },
-    {
-     "title": "Présidentielle 2027 : Teddy Riner en Guadeloupe, ses propositions et le déroulé de sa visite qui s'ouvre ce samedi",
-     "url": "https://rci.fm/guadeloupe/infos/Politique/Presidentielle-2027-Teddy-Riner-en-Guadeloupe-ses-propositions-et-le-deroule-de-sa",
-     "source": "RCI",
-     "excerpt": "Attendu ce samedi 26 décembre en Guadeloupe, Teddy Riner doit y tenir le premier meeting public de sa campagne présidentielle, au Gosier. Avant ce rendez-vous, le candidat a déjà esquissé plusieurs ax ...",
-     "image": "https://www.bing.com/th?id=ONUT.l4rvjMcSi7tUfk2YGXOAnw&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-26T00:06:00.000Z"
-    },
-    {
-     "title": "Teddy Riner au milieu d'une bagarre de rue à Saint-Ouen : il prend la parole et assure qu'il ne \"savait pas qu'il était filmé\"",
-     "url": "https://www.public.fr/teddy-riner-au-milieu-dune-bagarre-de-rue-a-saint-ouen-il-prend-la-parole-et-assure-quil-ne-savait-pas-quil-etait-filme",
-     "source": "Public.fr",
-     "excerpt": "Teddy Riner a séparé deux hommes qui se battaient en pleine rue à Saint-Ouen. Filmé à son insu, assure-t-il, le candidat à l’Élysée s’explique sur X.",
-     "image": "https://www.bing.com/th?id=ONUT.yIqrghH0HuwsIavpF8D5Cg&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-26T00:00:00.000Z"
-    },
-    {
-     "title": "Teddy Riner s’interpose dans une bagarre : la vidéo fait le buzz et fait des millions de vues",
-     "url": "https://www.lequotidien.re/article/politique/2026/12/26/teddy-riner-separe-bagarre-saint-ouen-video-25-decembre-2026",
-     "source": "Le Quotidien de la Réunion",
-     "excerpt": "Filmé à Saint-Ouen le 25 décembre, Teddy Riner est intervenu pour séparer deux hommes. Le judoka a confirmé la vidéo sur X.",
-     "image": "https://www.bing.com/th?id=ONUT.Sb8PjCWYnpzNWEG_SAJ-Gg&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-26T00:00:00.000Z"
-    },
-    {
-     "title": "DIRECT. Présidentielle 2027 : \"Je suis le candidat du peuple\" assure Teddy Riner avant son premier meeting de campagne ce soir en Guadeloupe",
-     "url": "https://www.ladepeche.fr/2026/12/26/direct-presidentielle-2027-je-suis-le-candidat-du-peuple-assure-teddy-riner-avant-son-premier-meeting-de-campagne-ce-soir-en-guadeloupe-13718878.php",
-     "source": "La Dépêche",
-     "excerpt": "Suivez les derniers échos de la campagne présidentielle 2027, en direct toute la journée sur ladepeche.fr, ce samedi 26 décembre 2026 ...",
-     "image": "https://www.bing.com/th?id=ONUT.MWto8MfI1k9TicxeO4z2MA&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-25T23:22:00.000Z"
-    },
-    {
-     "title": "Premier meeting pour Teddy Riner en Guadeloupe : de sa naissance à Pointe-à-Pitre à la rue de Courcelles à Paris, découvrez ses jeunes années avant les médailles et la ...",
-     "url": "https://www.gala.fr/politique/premier-meeting-pour-teddy-riner-en-guadeloupe-de-sa-naissance-a-pointe-a-pitre-a-la-rue-de-courcelles-a-paris-decouvrez-ses-jeunes-annees-avant-les-medailles-et-la-candidature-a-la-presidentielle-2027-20261226",
-     "source": "Gala",
-     "excerpt": "Ce samedi 26 décembre, Teddy Riner tient son tout premier meeting de campagne présidentielle en Guadeloupe. L’occasion de revenir sur ses jeunes années, entre sa naissance à Pointe-à-Pitre et sa vie à ...",
-     "image": "https://www.bing.com/th?id=ONUT.4SussaHEXfLhOWGsPsZbyA&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-25T16:01:00.000Z"
     }
    ],
    "videos": [],
@@ -9012,6 +9036,15 @@
      "duration": 20
     },
     {
+     "title": "\" Tout destin est cousu d'enfance \" - Fabien Roussel [10/11]",
+     "show": "L'actualité artistique et culturelle avec Europe 1",
+     "url": "https://podcasts.apple.com/fr/podcast/tout-destin-est-cousu-denfance-fabien-roussel-10-11/id415432320?i=1000809334384&uo=4",
+     "audio": "https://audio.audiomeans.fr/file/PcNCvtcnHj/4341c624-3118-4e5c-8a79-a39164647b47.mp3?_=1797517672&ps=6959a18f-1533-40a6-b41a-43d2cdedd753",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/68/9a/e8/689ae8ad-bfec-4aad-b833-2c59f18e0d05/mza_1610075492520330108.jpg/600x600bb.jpg",
+     "date": "2026-12-25T04:01:00.000Z",
+     "duration": 20
+    },
+    {
      "title": "Une proposition pour la France : Fabien Roussel veut remplacer le RSA par un emploi ou une formation - 17/12",
      "show": "5/7 Le Morning RMC",
      "url": "https://podcasts.apple.com/fr/podcast/une-proposition-pour-la-france-fabien-roussel-veut/id82344305?i=1000807980187&uo=4",
@@ -9073,15 +9106,6 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/db/b2/91/dbb291b4-2259-d5fe-87e1-1453527d53ec/mza_8750525521413888207.jpg/600x600bb.jpg",
      "date": "2026-12-01T07:45:36.000Z",
      "duration": 2
-    },
-    {
-     "title": "La grande interview : Fabien Roussel",
-     "show": "La grande interview",
-     "url": "https://podcasts.apple.com/fr/podcast/la-grande-interview-fabien-roussel/id1710379566?i=1000805008362&uo=4",
-     "audio": "https://sphinx.acast.com/p/open/s/64ec52ca55e02c001170839b/e/6b0e793285a2d798d796a49c/media.mp3",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/5c/05/5e/5c055e45-179f-c629-2f3e-6ddd3b38693b/mza_5609966133173854285.jpeg/600x600bb.jpg",
-     "date": "2026-12-01T07:37:20.000Z",
-     "duration": 20
     }
    ]
   },
@@ -9362,6 +9386,14 @@
    },
    "news": [
     {
+     "title": "OPINION. « Nous souhaitons la victoire de Dominique de Villepin », par 120 personnalités politiques et de la société civile",
+     "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/49271353137571/opinion-nous-souhaitons-la-victoire-de-dominique-de-villepin-par-120-personnalites-politiques-et-de-la-societe-civile",
+     "source": "La Tribune",
+     "excerpt": "Plus de 100 personnalités issues de divers horizons affichent leur soutien en faveur de la candidature de Dominique de Villepin à l’élection présidentielle.",
+     "image": "https://www.bing.com/th?id=ONUT.dDSSlRjwg1SPLZAd4UK3DA&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T10:30:00.000Z"
+    },
+    {
      "title": "Ingrid Betancourt a 65 ans : naissance en Colombie, études dans une grande école parisienne fondée en 1872 avec Dominique de Villepin comme prof, 1er mariage à 20 ans ...",
      "url": "https://www.gala.fr/politique/ingrid-betancourt-a-65-ans-naissance-en-colombie-etudes-dans-une-grande-ecole-parisienne-fondee-en-1872-avec-dominique-de-villepin-comme-prof-1er-mariage-a-20-ans-decouvrez-ses-jeunes-annees-20261225",
      "source": "Gala",
@@ -9440,14 +9472,6 @@
      "excerpt": "Dominique de Villepin, candidat de La France humaniste à l'élection présidentielle, est en visite sur notre île pour deux jours. Après un échange avec Serge Letchimy, en début de matinée, ce vendredi ...",
      "image": "https://www.bing.com/th?id=ONUT.Qbbpgv3bbkg6sGy2jpfamg&pid=News&w=800&h=450&c=14",
      "date": "2026-12-18T10:48:00.000Z"
-    },
-    {
-     "title": "[Vidéo] Présidentielle 2027 : Dominique de Villepin veut rattacher les Outre-mer directement à l’Élysée",
-     "url": "https://rci.fm/martinique/infos/Politique/Video-Presidentielle-2027-Dominique-de-Villepin-veut-rattacher-les-Outre-mer",
-     "source": "RCI",
-     "excerpt": "Invité du journal de 13 heures de RCI, l’ancien Premier ministre a défendu un pilotage direct des dossiers ultramarins depuis l’Élysée et présenté plusieurs propositions.",
-     "image": "https://www.bing.com/th?id=ONUT.qFw3Dj9_4ssy9_zXxRsoTQ&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-18T05:06:00.000Z"
     }
    ],
    "videos": [],
@@ -9499,6 +9523,15 @@
      "duration": 4
     },
     {
+     "title": "Dominique de Villepin : l'Élysée ou l'illusion ? - L’édito politique - 19/11",
+     "show": "L’édito politique de Guillaume Daret",
+     "url": "https://podcasts.apple.com/fr/podcast/dominique-de-villepin-l%C3%A9lys%C3%A9e-ou-lillusion-l%C3%A9dito/id1583012895?i=1000802866174&uo=4",
+     "audio": "https://altice.simplecastaudio.com/21b14608-e9bc-43e0-a72c-ae2e6d80b261/episodes/7ef11f92-374c-4208-9506-da62e6f8f971/audio/128/default.mp3?aid=rss_feed&awCollectionId=21b14608-e9bc-43e0-a72c-ae2e6d80b261&awEpisodeId=7ef11f92-374c-4208-9506-da62e6f8f971&category=TV+%26+Film&episode_published_at=2026-11-19T05%3A52%3A43&episode_title=Dominique+de+Villepin+%3A+l%27%C3%89lys%C3%A9e+ou+l%27illusion+%3F+-+L%E2%80%99%C3%A9dito+politique+-+19%2F11&feed=M5gzMP5o&network=228028218708&podcast_title=L%E2%80%99%C3%A9dito+politique+de+Guillaume+Daret",
+     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a9/28/67/a92867e7-272f-1b9e-ba12-2b6377630eea/mza_9801821019371001566.jpg/600x600bb.jpg",
+     "date": "2026-11-19T05:52:43.000Z",
+     "duration": 2
+    },
+    {
      "title": "Dominique de Villepin face à François Lenglet - Pourquoi président(e) ?",
      "show": "Pourquoi faire compliqué ?",
      "url": "https://podcasts.apple.com/fr/podcast/dominique-de-villepin-face-%C3%A0-fran%C3%A7ois-lenglet/id1846875439?i=1000802308410&uo=4",
@@ -9533,15 +9566,6 @@
      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/c9/8d/6a/c98d6a69-e84e-a0b6-14c1-4fc25c168adc/mza_15535157604024169660.jpg/600x600bb.jpg",
      "date": "2026-11-03T18:00:00.000Z",
      "duration": 5
-    },
-    {
-     "title": "Dominique de Villepin : le changement d'arc narratif - Personnage principal S02E09",
-     "show": "Nova le matin",
-     "url": "https://podcasts.apple.com/fr/podcast/dominique-de-villepin-le-changement-darc-narratif/id1708870925?i=1000798703799&uo=4",
-     "audio": "https://audio.audiomeans.fr/file/PcNCvtcnHj/5c325a18-72fc-4e19-88ef-d951735d9641.mp3?_=1793090616",
-     "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/a0/da/f7/a0daf751-89e7-a24f-6a7a-fe32105c11e9/mza_7109195948491071708.jpg/600x600bb.jpg",
-     "date": "2026-10-29T11:45:00.000Z",
-     "duration": 59
     }
    ]
   },
@@ -9579,6 +9603,22 @@
     "tiktok": "phdevilliers"
    },
    "news": [
+    {
+     "title": "Jordan Bardella au Puy du Fou pour le spectacle de Noël",
+     "url": "https://www.ohmymag.com/people/actu-people/art191838-jordan-bardella-au-puy-du-fou-pour-le-spectacle-de-noel.html",
+     "source": "Ohmymag",
+     "excerpt": "Jordan Bardella et Maria Carolina de Bourbon-Siciles ont assisté au Mystère de Noël au Puy du Fou. Retour sur leur soirée et les festivités du parc vendéen.",
+     "image": "https://www.bing.com/th?id=ONUT.lYG7E2yFFAO44MxbQqdbqA&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T12:01:00.000Z"
+    },
+    {
+     "title": "Accueil Un arrêté municipal pour le père Noël, Karl Marx en bonnet rouge et des élus sans ...",
+     "url": "https://www.estrepublicain.fr/elections/2026/12/26/un-arrete-municipal-pour-le-pere-noel-karl-marx-en-bonnet-rouge-et-des-elus-sans-treve-voici-les-coulisses-de-la-semaine-politique",
+     "source": "L'Est Républicain",
+     "excerpt": "Un arrêté municipal pour le père Noël, Karl Marx coiffé d’un bonnet rouge et des élus qui ne s’accordent aucune trêve politique : les fêtes de fin d’année ont inspiré la classe politique doubienne. Re ...",
+     "image": "https://www.bing.com/th?id=ONUT.utL4fCVYly1px1nWVqbn_A&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-26T09:21:00.000Z"
+    },
     {
      "title": "Le Puy du Fou raconté par Philippe de Villiers",
      "url": "https://programmetv.ouest-france.fr/documentaire/societe/le-puy-du-fou-raconte-par-philippe-de-villiers-m239589643/le-puy-du-fou-raconte-par-philippe-de-villiers-c330418260/",
@@ -9620,14 +9660,6 @@
      "date": "2026-12-22T09:12:00.000Z"
     },
     {
-     "title": "À quelques jours de Noël, Jordan Bardella et Maria Carolina s’offrent une escapade dans ce célèbre parc français",
-     "url": "https://www.melty.fr/people/a-quelques-jours-de-noel-jordan-bardella-et-maria-carolina-soffrent-une-escapade-dans-ce-celebre-parc-francais-2370929.html",
-     "source": "Melty",
-     "excerpt": "À quelques jours de Noël 2026, Jordan Bardella et Maria Carolina de Bourbon des Deux-Siciles ont choisi le Puy du Fou pour une parenthèse très remarquée. Entre romance affichée, décor vendéen et messa ...",
-     "image": "https://www.bing.com/th?id=ONUT.X_OU91SFkFQ5taajaZFMRQ&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-22T07:00:00.000Z"
-    },
-    {
      "title": "Gyrophare illégal : le chauffeur de Philippe de Villiers aurait été arrêté une seconde fois, selon Le Canard enchaîné",
      "url": "https://actu.fr/pays-de-la-loire/les-epesses_85082/gyrophare-illegal-le-chauffeur-de-philippe-de-villiers-aurait-ete-arrete-une-seconde-fois-selon-le-canard-enchaine_65212889.html",
      "source": "Actu.fr",
@@ -9652,14 +9684,6 @@
      "date": "2026-12-22T04:11:00.000Z"
     },
     {
-     "title": "TÉMOIGNAGE. \"Le Tarn m’a sauvée\" : élevée dans une famille catholique d'extrême droite, elle raconte comment elle a échappé à son destin de \"petite fasciste\"",
-     "url": "https://www.ladepeche.fr/2026/12/22/temoignage-le-tarn-ma-sauvee-elevee-dans-une-famille-catholique-dextreme-droite-elle-raconte-comment-elle-a-echappe-a-son-destin-de-petite-fasciste-13702557.php",
-     "source": "La Dépêche",
-     "excerpt": "Dans un livre au titre volontairement provocateur, \"Comment j’ai cessé d’être une petite fasciste\", Maylis Adhémar, Tarnaise d’origine, raconte son enfance au sein d’un milieu catholique traditionalis ...",
-     "image": "https://www.bing.com/th?id=ONUT.FwJ1ed9ZxZd1KVeRT-00jw&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-22T04:02:00.000Z"
-    },
-    {
      "title": "Jordan Bardella et Maria Carolina de Bourbon loin de Paris pour passer Noël en amoureux : leur escapade féerique dans un parc vendéen qui attire des millions de Français ...",
      "url": "https://www.closermag.fr/politique/jordan-bardella-et-maria-carolina-de-bourbon-loin-de-paris-pour-passer-noel-en-amoureux-leur-escapade-feerique-dans-un-parc-vendeen-qui-attire-des-millions-de-francais-avec-un-invite-de-marque-3675952",
      "source": "Closer",
@@ -9677,6 +9701,13 @@
     }
    ],
    "videos": [
+    {
+     "id": "VdD_D8izPDg",
+     "title": "📺 A soir à 22h sur CNews !",
+     "channel": "Philippe de Villiers",
+     "date": "2026-12-26T17:30:20.000Z",
+     "own": true
+    },
     {
      "id": "ad_0YKwnZGg",
      "title": "✨ Joyeux Noël à tous !",
@@ -9724,13 +9755,6 @@
      "title": "🎙La question de l’existence même de La France Insoumise finira par se poser !",
      "channel": "Philippe de Villiers",
      "date": "2026-12-15T17:35:07.000Z",
-     "own": true
-    },
-    {
-     "id": "z6nhw5-3Unk",
-     "title": "🎙Pourquoi dépenser 9 millions d’euros pour une telle altération patrimoniale à Notre-Dame ?",
-     "channel": "Philippe de Villiers",
-     "date": "2026-12-14T18:00:28.000Z",
      "own": true
     }
    ],
@@ -9890,11 +9914,11 @@
    },
    "news": [
     {
-     "title": "Sarah Knafo (33 ans) et Eric Zemmour (68 ans) ont deux enfants ensemble : comment s'appellent-ils?",
-     "url": "https://www.msn.com/fr-fr/actualite/other/sarah-knafo-33-ans-et-eric-zemmour-68-ans-ont-deux-enfants-ensemble-comment-s-appellent-ils/ar-AA2kl6RK",
+     "title": "Sarah Knafo (33 ans) et Eric Zemmour (68 ans) ont deux enfants ensemble : comment s'appellent-ils ?",
+     "url": "https://www.msn.com/fr-be/lifestyle/other/sarah-knafo-33-ans-et-eric-zemmour-68-ans-ont-deux-enfants-ensemble-comment-s-appellent-ils/ar-AA2kl4aX",
      "source": "Pleine Vie",
      "excerpt": "Sarah Knafo et Éric Zemmour protègent leur vie familiale des regards extérieurs. Pourtant, plusieurs médias ont révélé les prénoms de leurs deux enfants, un garçon et une fille. Une information revenu ...",
-     "image": "https://www.bing.com/th?id=ONUT._SKYT2KOrxxJ6hFEewoYIg&pid=News&w=800&h=450&c=14",
+     "image": "https://www.bing.com/th?id=ONUT.DzletCo7ndGUpogWBN8KHw&pid=News&w=800&h=450&c=14",
      "date": "2026-12-25T10:00:01.000Z"
     },
     {
@@ -9946,14 +9970,6 @@
      "date": "2026-12-20T03:34:00.000Z"
     },
     {
-     "title": "Sondage présidentielle 2027 : Jean-Luc Mélenchon jugé plus dangereux que Éric Zemmour et Marine Le Pen pour la démocratie",
-     "url": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-jean-luc-melenchon-juge-plus-dangereux-que-eric-zemmour-et-marine-le-pen-pour-la-democratie-18-12-2026-DH4VRMXSS5CSBM3DJ3CVFM2GB4.php",
-     "source": "Le Parisien",
-     "excerpt": "Selon un baromètre Verian pour Le Monde, 67 % des Français jugent Jean-Luc Mélenchon dangereux pour la démocratie, devançant Éric Zemmour, M ...",
-     "image": "https://www.bing.com/th?id=ONUT.2BdYRqMUQkWIgbkVEyMWEQ&pid=News&w=800&h=450&c=14",
-     "date": "2026-12-18T03:59:00.000Z"
-    },
-    {
      "title": "Sarah Knafo prête à soutenir un autre candidat qu’Éric Zemmour à la présidentielle de 2027 ? Les dessous d’un possible rapprochement",
      "url": "https://www.melty.fr/societe/sarah-knafo-prete-a-soutenir-un-autre-candidat-queric-zemmour-a-la-presidentielle-de-2027-les-dessous-dun-possible-rapprochement-2370206.html",
      "source": "Melty",
@@ -9984,6 +10000,14 @@
      "excerpt": "Candidat à l’élection présidentielle pour son parti d’extrême droite Reconquête !, Éric Zemmour est en réunion publique à Port-Saint-Père (Loire-Atlantique), ce mercredi soir 16 décembre. Une venue qu ...",
      "image": "https://www.bing.com/th?id=ONUT.hLy0FFYyxR5HDhQzTIxhGw&pid=News&w=800&h=450&c=14",
      "date": "2026-12-16T10:30:00.000Z"
+    },
+    {
+     "title": "Eric Zemmour : résultat du dernier sondage, popularité... Le tableau de bord de la présidentielle 2027",
+     "url": "https://www.linternaute.com/actualite/politique/11319835-eric-zemmour-resultat-du-dernier-sondage-popularite-le-tableau-de-bord-de-la-presidentielle-2027/",
+     "source": "Linternaute.com",
+     "excerpt": "Le candidat Reconquête à la présidentielle 2027, Eric Zemmour, ne décolle pas dans les sondages. Que pensent vraiment les Français de lui ? Le point grâce à notre baromètre complet.",
+     "image": "https://www.bing.com/th?id=ONUT.Uv4oF3vqEYYyw328usJQMg&pid=News&w=800&h=450&c=14",
+     "date": "2026-12-16T06:36:00.000Z"
     }
    ],
    "videos": [
